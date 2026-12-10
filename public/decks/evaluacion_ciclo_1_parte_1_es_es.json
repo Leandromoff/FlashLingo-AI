@@ -1,0 +1,1684 @@
+[
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_1",
+    "word": "Mi casa está cerca del supermercado.",
+    "translation": "A minha casa fica perto do supermercado.",
+    "syllables": [
+      "Mi",
+      "casa",
+      "está",
+      "cerca",
+      "del",
+      "supermercado"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mi ˈka.sa es.ˈta ˈθeɾ.ka del su.peɾ.meɾ.ˈka.ðo/",
+    "portuguesePhonetic": "[mi KA-sa ês-TA THÊR-ka dêl su-pêr-mêr-KA-dô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_2",
+    "word": "La estación de metro está lejos del gimnasio.",
+    "translation": "A estação de metrô fica longe da academia.",
+    "syllables": [
+      "La",
+      "estación",
+      "de",
+      "metro",
+      "está",
+      "lejos",
+      "del",
+      "gimnasio"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/la es.ta.ˈθjon de ˈme.tɾo es.ˈta ˈle.xos del xim.ˈna.sjo/",
+    "portuguesePhonetic": "[la ês-ta-THIÔN dê MÊ-trô ês-TA LÊ-rrôs dêl rrim-NA-siô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_3",
+    "word": "¿Dónde está la farmacia?",
+    "translation": "Onde fica a farmácia?",
+    "syllables": [
+      "Dónde",
+      "está",
+      "la",
+      "farmacia"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈdon.de es.ˈta la faɾ.ˈma.θja/",
+    "portuguesePhonetic": "[DÔN-dê ês-TA la far-MA-thia?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_4",
+    "word": "Mis hermanos están en casa.",
+    "translation": "Meus irmãos estão em casa.",
+    "syllables": [
+      "Mis",
+      "hermanos",
+      "están",
+      "en",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mis eɾ.ˈma.nos es.ˈtan en ˈka.sa/",
+    "portuguesePhonetic": "[mis êr-MA-nôs ês-TAN ên KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_5",
+    "word": "El restaurante está cerca de aquí, pero está cerrado.",
+    "translation": "O restaurante fica perto daqui, mas está fechado.",
+    "syllables": [
+      "El",
+      "restaurante",
+      "está",
+      "cerca",
+      "de",
+      "aquí",
+      "pero",
+      "está",
+      "cerrado"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/el res.tau.ˈɾan.te es.ˈta ˈθeɾ.ka de a.ˈki ˈpe.ɾo es.ˈta θe.ˈra.ðo/",
+    "portuguesePhonetic": "[êl rrês-tau-RAN-tê ês-TA THÊR-ka dê a-KI, PÊ-rô ês-TA thê-RRA-dô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_6",
+    "word": "Soy brasileño y estoy en España.",
+    "translation": "Sou brasileiro e estou na Espanha.",
+    "syllables": [
+      "Soy",
+      "brasileño",
+      "y",
+      "estoy",
+      "en",
+      "España"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/soj bɾa.si.ˈle.ɲo i es.ˈtoj en es.ˈpa.ɲa/",
+    "portuguesePhonetic": "[sói bra-si-LÊ-nhô i ês-TÓI ên ês-PA-nha]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_7",
+    "word": "Nuestra casa está en una calle tranquila.",
+    "translation": "Nossa casa fica numa rua tranquila.",
+    "syllables": [
+      "Nuestra",
+      "casa",
+      "está",
+      "en",
+      "una",
+      "calle",
+      "tranquila"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈnwes.tɾa ˈka.sa es.ˈta en ˈu.na ˈka.ʝe tɾaŋ.ˈki.la/",
+    "portuguesePhonetic": "[NUÊS-tra KA-sa ês-TA ên U-na KA-iê tran-KI-la]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_8",
+    "word": "El gimnasio está al lado de la estación de metro.",
+    "translation": "A academia fica ao lado da estação de metrô.",
+    "syllables": [
+      "El",
+      "gimnasio",
+      "está",
+      "al",
+      "lado",
+      "de",
+      "la",
+      "estación",
+      "de",
+      "metro"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/el xim.ˈna.sjo es.ˈta al ˈla.ðo de la es.ta.ˈθjon de ˈme.tɾo/",
+    "portuguesePhonetic": "[êl rrim-NA-siô ês-TA al LA-dô dê la ês-ta-THIÔN dê MÊ-trô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_9",
+    "word": "La farmacia está cerca de mi casa.",
+    "translation": "A farmácia fica perto da minha casa.",
+    "syllables": [
+      "La",
+      "farmacia",
+      "está",
+      "cerca",
+      "de",
+      "mi",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/la faɾ.ˈma.θja es.ˈta ˈθeɾ.ka de mi ˈka.sa/",
+    "portuguesePhonetic": "[la far-MA-thia ês-TA THÊR-ka dê mi KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_10",
+    "word": "Mis amigos están en España.",
+    "translation": "Meus amigos estão na Espanha.",
+    "syllables": [
+      "Mis",
+      "amigos",
+      "están",
+      "en",
+      "España"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mis a.ˈmi.gos es.ˈtan en es.ˈpa.ɲa/",
+    "portuguesePhonetic": "[mis a-MI-gôs ês-TAN ên ês-PA-nha]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_11",
+    "word": "¿Dónde está el supermercado?",
+    "translation": "Onde fica o supermercado?",
+    "syllables": [
+      "Dónde",
+      "está",
+      "el",
+      "supermercado"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈdon.de es.ˈta el su.peɾ.meɾ.ˈka.ðo/",
+    "portuguesePhonetic": "[DÔN-dê ês-TA êl su-pêr-mêr-KA-dô?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_12",
+    "word": "Nuestra casa está al lado del gimnasio.",
+    "translation": "Nossa casa fica ao lado da academia.",
+    "syllables": [
+      "Nuestra",
+      "casa",
+      "está",
+      "al",
+      "lado",
+      "del",
+      "gimnasio"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈnwes.tɾa ˈka.sa es.ˈta al ˈla.ðo del xim.ˈna.sjo/",
+    "portuguesePhonetic": "[NUÊS-tra KA-sa ês-TA al LA-dô dêl rrim-NA-siô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_13",
+    "word": "La estación está lejos de aquí, pero el restaurante está cerca.",
+    "translation": "A estação fica longe daqui, mas o restaurante fica perto.",
+    "syllables": [
+      "La",
+      "estación",
+      "está",
+      "lejos",
+      "de",
+      "aquí",
+      "pero",
+      "el",
+      "restaurante",
+      "está",
+      "cerca"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/la es.ta.ˈθjon es.ˈta ˈle.xos de a.ˈki ˈpe.ɾo el res.tau.ˈɾan.te es.ˈta ˈθeɾ.ka/",
+    "portuguesePhonetic": "[la ês-ta-THIÔN ês-TA LÊ-rrôs dê a-KI, PÊ-rô êl rrês-tau-RAN-tê ês-TA THÊR-ka]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_14",
+    "word": "Mañana voy a estudiar español.",
+    "translation": "Amanhã vou estudar espanhol.",
+    "syllables": [
+      "Mañana",
+      "voy",
+      "a",
+      "estudiar",
+      "español"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ma.ˈɲa.na boj a es.tu.ˈðjaɾ es.pa.ˈɲol/",
+    "portuguesePhonetic": "[ma-NHA-na BÓI a ês-tu-DIAR ês-pa-NHÔL]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_15",
+    "word": "Mi esposa va a trabajar por la mañana.",
+    "translation": "Minha esposa vai trabalhar pela manhã.",
+    "syllables": [
+      "Mi",
+      "esposa",
+      "va",
+      "a",
+      "trabajar",
+      "por",
+      "la",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mi es.ˈpo.sa ba a tɾa.βa.ˈxaɾ poɾ la ma.ˈɲa.na/",
+    "portuguesePhonetic": "[mi ês-PÔ-sa BA a tra-ba-RRAR pôr la ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_16",
+    "word": "Vamos a visitar un apartamento.",
+    "translation": "Nós vamos visitar um apartamento.",
+    "syllables": [
+      "Vamos",
+      "a",
+      "visitar",
+      "un",
+      "apartamento"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈba.mos a bi.si.ˈtaɾ un a.paɾ.ta.ˈmen.to/",
+    "portuguesePhonetic": "[BA-môs a bi-si-TAR un a-par-ta-MÊN-tô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_17",
+    "word": "Mis amigos van a comprar pan.",
+    "translation": "Meus amigos vão comprar pão.",
+    "syllables": [
+      "Mis",
+      "amigos",
+      "van",
+      "a",
+      "comprar",
+      "pan"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mis a.ˈmi.gos ban a kom.ˈpɾaɾ pan/",
+    "portuguesePhonetic": "[mis a-MI-gôs BAN a kôm-PRAR pan]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_18",
+    "word": "¿Vas a entrenar mañana?",
+    "translation": "Você vai treinar amanhã?",
+    "syllables": [
+      "Vas",
+      "a",
+      "entrenar",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/bas a en.tɾe.ˈnaɾ ma.ˈɲa.na/",
+    "portuguesePhonetic": "[BAS a ên-trê-NAR ma-NHA-na?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_19",
+    "word": "Hoy no voy a cocinar.",
+    "translation": "Hoje não vou cozinhar.",
+    "syllables": [
+      "Hoy",
+      "no",
+      "voy",
+      "a",
+      "cocinar"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/oj no boj a ko.θi.ˈnaɾ/",
+    "portuguesePhonetic": "[ÓI nô BÓI a kô-thi-NAR]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_20",
+    "word": "Después del desayuno, vamos a caminar.",
+    "translation": "Depois do café da manhã, vamos caminhar.",
+    "syllables": [
+      "Después",
+      "del",
+      "desayuno",
+      "vamos",
+      "a",
+      "caminar"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/des.ˈpwes del de.sa.ˈʝu.no ˈba.mos a ka.mi.ˈnaɾ/",
+    "portuguesePhonetic": "[dês-PUÊS dêl dê-sa-IU-nô, BA-môs a ka-mi-NAR]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_21",
+    "word": "Voy a hablar con el profesor porque no entendí el ejercicio.",
+    "translation": "Vou falar com o professor porque não entendi o exercício.",
+    "syllables": [
+      "Voy",
+      "a",
+      "hablar",
+      "con",
+      "el",
+      "profesor",
+      "porque",
+      "no",
+      "entendí",
+      "el",
+      "ejercicio"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/boj a a.ˈβlaɾ kon el pɾo.fe.ˈsoɾ ˈpoɾ.ke no en.ten.ˈdi el e.xeɾ.ˈθi.θjo/",
+    "portuguesePhonetic": "[BÓI a a-BLAR kôn êl prô-fê-SÔR PÔR-kê nô ên-tên-DI êl ê-rrêr-THI-thiô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_22",
+    "word": "Hoy no voy a estudiar.",
+    "translation": "Hoje não vou estudar.",
+    "syllables": [
+      "Hoy",
+      "no",
+      "voy",
+      "a",
+      "estudiar"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/oj no boj a es.tu.ˈðjaɾ/",
+    "portuguesePhonetic": "[ÓI nô BÓI a ês-tu-DIAR]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_23",
+    "word": "Mi esposa va a comprar pan mañana.",
+    "translation": "Minha esposa vai comprar pão amanhã.",
+    "syllables": [
+      "Mi",
+      "esposa",
+      "va",
+      "a",
+      "comprar",
+      "pan",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mi es.ˈpo.sa ba a kom.ˈpɾaɾ pan ma.ˈɲa.na/",
+    "portuguesePhonetic": "[mi ês-PÔ-sa BA a kôm-PRAR pan ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_24",
+    "word": "Vamos a entrenar por la mañana.",
+    "translation": "Nós vamos treinar pela manhã.",
+    "syllables": [
+      "Vamos",
+      "a",
+      "entrenar",
+      "por",
+      "la",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈba.mos a en.tɾe.ˈnaɾ poɾ la ma.ˈɲa.na/",
+    "portuguesePhonetic": "[BA-môs a ên-trê-NAR pôr la ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_25",
+    "word": "¿Vas a visitar el apartamento mañana?",
+    "translation": "Você vai visitar o apartamento amanhã?",
+    "syllables": [
+      "Vas",
+      "a",
+      "visitar",
+      "el",
+      "apartamento",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/bas a bi.si.ˈtaɾ el a.paɾ.ta.ˈmen.to ma.ˈɲa.na/",
+    "portuguesePhonetic": "[BAS a bi-si-TAR êl a-par-ta-MÊN-tô ma-NHA-na?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_26",
+    "word": "Mis amigos van a hablar con el profesor.",
+    "translation": "Meus amigos vão falar com o professor.",
+    "syllables": [
+      "Mis",
+      "amigos",
+      "van",
+      "a",
+      "hablar",
+      "con",
+      "el",
+      "profesor"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mis a.ˈmi.gos ban a a.ˈβlaɾ kon el pɾo.fe.ˈsoɾ/",
+    "portuguesePhonetic": "[mis a-MI-gôs BAN a a-BLAR kôn êl prô-fê-SÔR]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_27",
+    "word": "Hoy voy al gimnasio para entrenar con mi esposa.",
+    "translation": "Hoje vou à academia para treinar com minha esposa.",
+    "syllables": [
+      "Hoy",
+      "voy",
+      "al",
+      "gimnasio",
+      "para",
+      "entrenar",
+      "con",
+      "mi",
+      "esposa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/oj boj al xim.ˈna.sjo ˈpa.ɾa en.tɾe.ˈnaɾ kon mi es.ˈpo.sa/",
+    "portuguesePhonetic": "[ÓI BÓI al rrim-NA-siô PA-ra ên-trê-NAR kôn mi ês-PÔ-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_28",
+    "word": "Hoy voy a entrenar con mi esposa en el gimnasio.",
+    "translation": "Hoje vou treinar com minha esposa na academia.",
+    "syllables": [
+      "Hoy",
+      "voy",
+      "a",
+      "entrenar",
+      "con",
+      "mi",
+      "esposa",
+      "en",
+      "el",
+      "gimnasio"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/oj boj a en.tɾe.ˈnaɾ kon mi es.ˈpo.sa en el xim.ˈna.sjo/",
+    "portuguesePhonetic": "[ÓI BÓI a ên-trê-NAR kôn mi ês-PÔ-sa ên êl rrim-NA-siô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_29",
+    "word": "Mañana mi esposa va a viajar a casa de sus padres.",
+    "translation": "Amanhã minha esposa vai viajar para a casa dos pais dela.",
+    "syllables": [
+      "Mañana",
+      "mi",
+      "esposa",
+      "va",
+      "a",
+      "viajar",
+      "a",
+      "casa",
+      "de",
+      "sus",
+      "padres"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ma.ˈɲa.na mi es.ˈpo.sa ba a bja.ˈxaɾ a ˈka.sa de sus ˈpa.ðɾes/",
+    "portuguesePhonetic": "[ma-NHA-na mi ês-PÔ-sa BA a bia-RRAR a KA-sa dê sus PA-drês]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_30",
+    "word": "Vamos a comer juntos en un restaurante cerca de nuestra casa.",
+    "translation": "Vamos almoçar juntos em um restaurante perto da nossa casa.",
+    "syllables": [
+      "Vamos",
+      "a",
+      "comer",
+      "juntos",
+      "en",
+      "un",
+      "restaurante",
+      "cerca",
+      "de",
+      "nuestra",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈba.mos a ko.ˈmeɾ ˈxun.tos en un res.tau.ˈɾan.te ˈθeɾ.ka de ˈnwes.tɾa ˈka.sa/",
+    "portuguesePhonetic": "[BA-môs a kô-MÊR RRUN-tôs ên un rrês-tau-RAN-tê THÊR-ka dê NUÊS-tra KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_31",
+    "word": "Mi esposa va a viajar mañana.",
+    "translation": "Minha esposa vai viajar amanhã.",
+    "syllables": [
+      "Mi",
+      "esposa",
+      "va",
+      "a",
+      "viajar",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mi es.ˈpo.sa ba a bja.ˈxaɾ ma.ˈɲa.na/",
+    "portuguesePhonetic": "[mi ês-PÔ-sa BA a bia-RRAR ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_32",
+    "word": "Vamos a comer juntos.",
+    "translation": "Nós vamos almoçar juntos.",
+    "syllables": [
+      "Vamos",
+      "a",
+      "comer",
+      "juntos"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈba.mos a ko.ˈmeɾ ˈxun.tos/",
+    "portuguesePhonetic": "[BA-môs a kô-MÊR RRUN-tôs]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_33",
+    "word": "Hoy voy a entrenar en el gimnasio.",
+    "translation": "Hoje vou treinar na academia.",
+    "syllables": [
+      "Hoy",
+      "voy",
+      "a",
+      "entrenar",
+      "en",
+      "el",
+      "gimnasio"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/oj boj a en.tɾe.ˈnaɾ en el xim.ˈna.sjo/",
+    "portuguesePhonetic": "[ÓI BÓI a ên-trê-NAR ên êl rrim-NA-siô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_34",
+    "word": "Mis hermanos viven en España.",
+    "translation": "Meus irmãos moram na Espanha.",
+    "syllables": [
+      "Mis",
+      "hermanos",
+      "viven",
+      "en",
+      "España"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mis eɾ.ˈma.nos ˈbi.βen en es.ˈpa.ɲa/",
+    "portuguesePhonetic": "[mis êr-MA-nôs BI-bên ên ês-PA-nha]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_35",
+    "word": "Mi amiga está en casa.",
+    "translation": "Minha amiga está em casa.",
+    "syllables": [
+      "Mi",
+      "amiga",
+      "está",
+      "en",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mi a.ˈmi.ga es.ˈta en ˈka.sa/",
+    "portuguesePhonetic": "[mi a-MI-ga ês-TA ên KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_36",
+    "word": "Nuestros amigos van a entrenar mañana.",
+    "translation": "Nossos amigos vão treinar amanhã.",
+    "syllables": [
+      "Nuestros",
+      "amigos",
+      "van",
+      "a",
+      "entrenar",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈnwes.tɾos a.ˈmi.gos ban a en.tɾe.ˈnaɾ ma.ˈɲa.na/",
+    "portuguesePhonetic": "[NUÊS-trôs a-MI-gôs BAN a ên-trê-NAR ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_37",
+    "word": "¿Cuánto cuesta un café?",
+    "translation": "Quanto custa um café?",
+    "syllables": [
+      "Cuánto",
+      "cuesta",
+      "un",
+      "café"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkwan.to ˈkwes.ta un ka.ˈfe/",
+    "portuguesePhonetic": "[KUAN-tô KUÊS-ta un ka-FÉ?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_38",
+    "word": "¿Cuánto cuestan dos tostadas?",
+    "translation": "Quanto custam duas torradas?",
+    "syllables": [
+      "Cuánto",
+      "cuestan",
+      "dos",
+      "tostadas"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkwan.to ˈkwes.tan dos tos.ˈta.ðas/",
+    "portuguesePhonetic": "[KUAN-tô KUÊS-tan dôs tôs-TA-das?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_39",
+    "word": "¿Tus hermanas están en el gimnasio?",
+    "translation": "Suas irmãs estão na academia?",
+    "syllables": [
+      "Tus",
+      "hermanas",
+      "están",
+      "en",
+      "el",
+      "gimnasio"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/tus eɾ.ˈma.nas es.ˈtan en el xim.ˈna.sjo/",
+    "portuguesePhonetic": "[tus êr-MA-nas ês-TAN ên êl rrim-NA-siô?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_40",
+    "word": "Mis amigos viven en España.",
+    "translation": "Meus amigos moram na Espanha.",
+    "syllables": [
+      "Mis",
+      "amigos",
+      "viven",
+      "en",
+      "España"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mis a.ˈmi.gos ˈbi.βen en es.ˈpa.ɲa/",
+    "portuguesePhonetic": "[mis a-MI-gôs BI-bên ên ês-PA-nha]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_41",
+    "word": "Quiero un café y dos tostadas.",
+    "translation": "Quero um café e duas torradas.",
+    "syllables": [
+      "Quiero",
+      "un",
+      "café",
+      "y",
+      "dos",
+      "tostadas"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkje.ɾo un ka.ˈfe i dos tos.ˈta.ðas/",
+    "portuguesePhonetic": "[KIÊ-rô un ka-FÉ i dôs tôs-TA-das]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_42",
+    "word": "¿Tus hermanos van a viajar mañana?",
+    "translation": "Seus irmãos vão viajar amanhã?",
+    "syllables": [
+      "Tus",
+      "hermanos",
+      "van",
+      "a",
+      "viajar",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/tus eɾ.ˈma.nos ban a bja.ˈxaɾ ma.ˈɲa.na/",
+    "portuguesePhonetic": "[tus êr-MA-nôs BAN a bia-RRAR ma-NHA-na?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_43",
+    "word": "¿Cuánto cuestan tres cafés?",
+    "translation": "Quanto custam três cafés?",
+    "syllables": [
+      "Cuánto",
+      "cuestan",
+      "tres",
+      "cafés"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkwan.to ˈkwes.tan tɾes ka.ˈfes/",
+    "portuguesePhonetic": "[KUAN-tô KUÊS-tan três ka-FÉS?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_44",
+    "word": "Me gusta estudiar español por la mañana.",
+    "translation": "Gosto de estudar espanhol pela manhã.",
+    "syllables": [
+      "Me",
+      "gusta",
+      "estudiar",
+      "español",
+      "por",
+      "la",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/me ˈgus.ta es.tu.ˈðjaɾ es.pa.ˈɲol poɾ la ma.ˈɲa.na/",
+    "portuguesePhonetic": "[mê GUS-ta ês-tu-DIAR ês-pa-NHÔL pôr la ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_45",
+    "word": "Mi esposa prefiere entrenar por la tarde.",
+    "translation": "Minha esposa prefere treinar à tarde.",
+    "syllables": [
+      "Mi",
+      "esposa",
+      "prefiere",
+      "entrenar",
+      "por",
+      "la",
+      "tarde"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mi es.ˈpo.sa pɾe.ˈfje.ɾe en.tɾe.ˈnaɾ poɾ la ˈtaɾ.ðe/",
+    "portuguesePhonetic": "[mi ês-PÔ-sa prê-FIÊ-rê ên-trê-NAR pôr la TAR-dê]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_46",
+    "word": "Me gustan las tostadas con tomate.",
+    "translation": "Gosto de torradas com tomate.",
+    "syllables": [
+      "Me",
+      "gustan",
+      "las",
+      "tostadas",
+      "con",
+      "tomate"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/me ˈgus.tan las tos.ˈta.ðas kon to.ˈma.te/",
+    "portuguesePhonetic": "[mê GUS-tan las tôs-TA-das kôn tô-MA-tê]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_47",
+    "word": "Prefiero desayunar en casa.",
+    "translation": "Prefiro tomar café da manhã em casa.",
+    "syllables": [
+      "Prefiero",
+      "desayunar",
+      "en",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/pɾe.ˈfje.ɾo de.sa.ʝu.ˈnaɾ en ˈka.sa/",
+    "portuguesePhonetic": "[prê-FIÊ-rô dê-sa-iu-NAR ên KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_48",
+    "word": "Normalmente, mis amigos trabajan por la mañana.",
+    "translation": "Normalmente, meus amigos trabalham pela manhã.",
+    "syllables": [
+      "Normalmente",
+      "mis",
+      "amigos",
+      "trabajan",
+      "por",
+      "la",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/noɾ.mal.ˈmen.te mis a.ˈmi.gos tɾa.ˈβa.xan poɾ la ma.ˈɲa.na/",
+    "portuguesePhonetic": "[nôr-mal-MÊN-tê, mis a-MI-gôs tra-BA-rran pôr la ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_49",
+    "word": "¿Te gusta caminar cerca de casa?",
+    "translation": "Você gosta de caminhar perto de casa?",
+    "syllables": [
+      "Te",
+      "gusta",
+      "caminar",
+      "cerca",
+      "de",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/te ˈgus.ta ka.mi.ˈnaɾ ˈθeɾ.ka de ˈka.sa/",
+    "portuguesePhonetic": "[tê GUS-ta ka-mi-NAR THÊR-ka dê KA-sa?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_50",
+    "word": "Me gusta entrenar por la tarde.",
+    "translation": "Gosto de treinar à tarde.",
+    "syllables": [
+      "Me",
+      "gusta",
+      "entrenar",
+      "por",
+      "la",
+      "tarde"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/me ˈgus.ta en.tɾe.ˈnaɾ poɾ la ˈtaɾ.ðe/",
+    "portuguesePhonetic": "[mê GUS-ta ên-trê-NAR pôr la TAR-dê]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_51",
+    "word": "Mi esposa prefiere desayunar en casa.",
+    "translation": "Minha esposa prefere tomar café da manhã em casa.",
+    "syllables": [
+      "Mi",
+      "esposa",
+      "prefiere",
+      "desayunar",
+      "en",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mi es.ˈpo.sa pɾe.ˈfje.ɾe de.sa.ʝu.ˈnaɾ en ˈka.sa/",
+    "portuguesePhonetic": "[mi ês-PÔ-sa prê-FIÊ-rê dê-sa-iu-NAR ên KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_52",
+    "word": "¿Te gustan los cafés y los restaurantes?",
+    "translation": "Você gosta de cafés e restaurantes?",
+    "syllables": [
+      "Te",
+      "gustan",
+      "los",
+      "cafés",
+      "y",
+      "los",
+      "restaurantes"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/te ˈgus.tan los ka.ˈfes i los res.tau.ˈɾan.tes/",
+    "portuguesePhonetic": "[tê GUS-tan lôs ka-FÉS i lôs rrês-tau-RAN-tês?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_53",
+    "word": "Mañana voy a caminar, pero hoy prefiero estudiar.",
+    "translation": "Amanhã vou caminhar, mas hoje prefiro estudar.",
+    "syllables": [
+      "Mañana",
+      "voy",
+      "a",
+      "caminar",
+      "pero",
+      "hoy",
+      "prefiero",
+      "estudiar"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ma.ˈɲa.na boj a ka.mi.ˈnaɾ ˈpe.ɾo oj pɾe.ˈfje.ɾo es.tu.ˈðjaɾ/",
+    "portuguesePhonetic": "[ma-NHA-na BÓI a ka-mi-NAR, PÊ-rô ÓI prê-FIÊ-rô ês-tu-DIAR]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_54",
+    "word": "¿Te gusta entrenar?",
+    "translation": "Você gosta de treinar?",
+    "syllables": [
+      "Te",
+      "gusta",
+      "entrenar"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/te ˈgus.ta en.tɾe.ˈnaɾ/",
+    "portuguesePhonetic": "[tê GUS-ta ên-trê-NAR?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_55",
+    "word": "¿Te gustan las tostadas?",
+    "translation": "Você gosta de torradas?",
+    "syllables": [
+      "Te",
+      "gustan",
+      "las",
+      "tostadas"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/te ˈgus.tan las tos.ˈta.ðas/",
+    "portuguesePhonetic": "[tê GUS-tan las tôs-TA-das?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_56",
+    "word": "¿Te gustan los restaurantes españoles?",
+    "translation": "Você gosta de restaurantes espanhóis?",
+    "syllables": [
+      "Te",
+      "gustan",
+      "los",
+      "restaurantes",
+      "españoles"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/te ˈgus.tan los res.tau.ˈɾan.tes es.pa.ˈɲo.les/",
+    "portuguesePhonetic": "[tê GUS-tan lôs rrês-tau-RAN-tês ês-pa-NHÔ-lês?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_57",
+    "word": "Hoy voy al supermercado a pie.",
+    "translation": "Hoje vou ao supermercado a pé.",
+    "syllables": [
+      "Hoy",
+      "voy",
+      "al",
+      "supermercado",
+      "a",
+      "pie"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/oj boj al su.peɾ.meɾ.ˈka.ðo a pje/",
+    "portuguesePhonetic": "[ÓI BÓI al su-pêr-mêr-KA-dô a PIÊ]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_58",
+    "word": "Mi esposa está en el gimnasio.",
+    "translation": "Minha esposa está na academia.",
+    "syllables": [
+      "Mi",
+      "esposa",
+      "está",
+      "en",
+      "el",
+      "gimnasio"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mi es.ˈpo.sa es.ˈta en el xim.ˈna.sjo/",
+    "portuguesePhonetic": "[mi ês-PÔ-sa ês-TA ên êl rrim-NA-siô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_59",
+    "word": "Después del trabajo, vuelvo a casa.",
+    "translation": "Depois do trabalho, volto para casa.",
+    "syllables": [
+      "Después",
+      "del",
+      "trabajo",
+      "vuelvo",
+      "a",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/des.ˈpwes del tɾa.ˈβa.xo ˈbwel.βo a ˈka.sa/",
+    "portuguesePhonetic": "[dês-PUÊS dêl tra-BA-rrô, BUÊL-bô a KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_60",
+    "word": "La farmacia está al lado de la estación de metro.",
+    "translation": "A farmácia fica ao lado da estação de metrô.",
+    "syllables": [
+      "La",
+      "farmacia",
+      "está",
+      "al",
+      "lado",
+      "de",
+      "la",
+      "estación",
+      "de",
+      "metro"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/la faɾ.ˈma.θja es.ˈta al ˈla.ðo de la es.ta.ˈθjon de ˈme.tɾo/",
+    "portuguesePhonetic": "[la far-MA-thia ês-TA al LA-dô dê la ês-ta-THIÔN dê MÊ-trô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_61",
+    "word": "Mañana vamos a viajar a España.",
+    "translation": "Amanhã vamos viajar para a Espanha.",
+    "syllables": [
+      "Mañana",
+      "vamos",
+      "a",
+      "viajar",
+      "a",
+      "España"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ma.ˈɲa.na ˈba.mos a bja.ˈxaɾ a es.ˈpa.ɲa/",
+    "portuguesePhonetic": "[ma-NHA-na BA-môs a bia-RRAR a ês-PA-nha]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_62",
+    "word": "Me gusta caminar con mi esposa cerca de casa.",
+    "translation": "Gosto de caminhar com minha esposa perto de casa.",
+    "syllables": [
+      "Me",
+      "gusta",
+      "caminar",
+      "con",
+      "mi",
+      "esposa",
+      "cerca",
+      "de",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/me ˈgus.ta ka.mi.ˈnaɾ kon mi es.ˈpo.sa ˈθeɾ.ka de ˈka.sa/",
+    "portuguesePhonetic": "[mê GUS-ta ka-mi-NAR kôn mi ês-PÔ-sa THÊR-ka dê KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_63",
+    "word": "Después del gimnasio, vuelvo a casa.",
+    "translation": "Depois da academia, volto para casa.",
+    "syllables": [
+      "Después",
+      "del",
+      "gimnasio",
+      "vuelvo",
+      "a",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/des.ˈpwes del xim.ˈna.sjo ˈbwel.βo a ˈka.sa/",
+    "portuguesePhonetic": "[dês-PUÊS dêl rrim-NA-siô, BUÊL-bô a KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_64",
+    "word": "El supermercado está al lado de la farmacia.",
+    "translation": "O supermercado fica ao lado da farmácia.",
+    "syllables": [
+      "El",
+      "supermercado",
+      "está",
+      "al",
+      "lado",
+      "de",
+      "la",
+      "farmacia"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/el su.peɾ.meɾ.ˈka.ðo es.ˈta al ˈla.ðo de la faɾ.ˈma.θja/",
+    "portuguesePhonetic": "[êl su-pêr-mêr-KA-dô ês-TA al LA-dô dê la far-MA-thia]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_65",
+    "word": "Mañana mi esposa va a viajar a España.",
+    "translation": "Amanhã minha esposa vai viajar para a Espanha.",
+    "syllables": [
+      "Mañana",
+      "mi",
+      "esposa",
+      "va",
+      "a",
+      "viajar",
+      "a",
+      "España"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ma.ˈɲa.na mi es.ˈpo.sa ba a bja.ˈxaɾ a es.ˈpa.ɲa/",
+    "portuguesePhonetic": "[ma-NHA-na mi ês-PÔ-sa BA a bia-RRAR a ês-PA-nha]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_66",
+    "word": "Nos gusta caminar cerca de casa.",
+    "translation": "Gostamos de caminhar perto de casa.",
+    "syllables": [
+      "Nos",
+      "gusta",
+      "caminar",
+      "cerca",
+      "de",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/nos ˈgus.ta ka.mi.ˈnaɾ ˈθeɾ.ka de ˈka.sa/",
+    "portuguesePhonetic": "[nôs GUS-ta ka-mi-NAR THÊR-ka dê KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_67",
+    "word": "Buenos días. Quiero matricularme en este gimnasio.",
+    "translation": "Bom dia. Quero me matricular nesta academia.",
+    "syllables": [
+      "Buenos",
+      "días",
+      "Quiero",
+      "matricularme",
+      "en",
+      "este",
+      "gimnasio"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈbwe.nos ˈdi.as ˈkje.ɾo ma.tɾi.ku.ˈlaɾ.me en ˈes.te xim.ˈna.sjo/",
+    "portuguesePhonetic": "[BUÊ-nôs DI-as. KIÊ-rô ma-tri-ku-LAR-mê ên ÊS-tê rrim-NA-siô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_68",
+    "word": "Quiero apuntarme a este gimnasio.",
+    "translation": "Quero me matricular nesta academia.",
+    "syllables": [
+      "Quiero",
+      "apuntarme",
+      "a",
+      "este",
+      "gimnasio"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkje.ɾo a.pun.ˈtaɾ.me a ˈes.te xim.ˈna.sjo/",
+    "portuguesePhonetic": "[KIÊ-rô a-pun-TAR-mê a ÊS-tê rrim-NA-siô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_69",
+    "word": "¿Podría explicarme cómo funciona la cuota mensual?",
+    "translation": "Poderia me explicar como funciona a mensalidade?",
+    "syllables": [
+      "Podría",
+      "explicarme",
+      "cómo",
+      "funciona",
+      "la",
+      "cuota",
+      "mensual"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/po.ˈðɾi.a eks.pli.ˈkaɾ.me ˈko.mo fun.ˈθjo.na la ˈkwo.ta men.ˈswal/",
+    "portuguesePhonetic": "[pô-DRI-a êks-pli-KAR-mê KÔ-mô fun-THIÔ-na la KUÔ-ta mên-SUAL?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_70",
+    "word": "¿Cuánto cuesta una clase de prueba?",
+    "translation": "Quanto custa uma aula de teste?",
+    "syllables": [
+      "Cuánto",
+      "cuesta",
+      "una",
+      "clase",
+      "de",
+      "prueba"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkwan.to ˈkwes.ta ˈu.na ˈkla.se de ˈpɾwe.βa/",
+    "portuguesePhonetic": "[KUAN-tô KUÊS-ta U-na KLA-sê dê PRUÊ-ba?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_71",
+    "word": "Mi esposa también quiere entrenar aquí.",
+    "translation": "Minha esposa também quer treinar aqui.",
+    "syllables": [
+      "Mi",
+      "esposa",
+      "también",
+      "quiere",
+      "entrenar",
+      "aquí"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mi es.ˈpo.sa tam.ˈbjen ˈkje.ɾe en.tɾe.ˈnaɾ a.ˈki/",
+    "portuguesePhonetic": "[mi ês-PÔ-sa tam-BIÊN KIÊ-rê ên-trê-NAR a-KI]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_72",
+    "word": "¿Podemos visitar el gimnasio antes de pagar?",
+    "translation": "Podemos visitar a academia antes de pagar?",
+    "syllables": [
+      "Podemos",
+      "visitar",
+      "el",
+      "gimnasio",
+      "antes",
+      "de",
+      "pagar"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/po.ˈðe.mos bi.si.ˈtaɾ el xim.ˈna.sjo ˈan.tes de pa.ˈgaɾ/",
+    "portuguesePhonetic": "[pô-DÊ-môs bi-si-TAR êl rrim-NA-siô AN-tês dê pa-GAR?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_73",
+    "word": "Quiero hacer una clase de prueba.",
+    "translation": "Quero fazer uma aula de teste.",
+    "syllables": [
+      "Quiero",
+      "hacer",
+      "una",
+      "clase",
+      "de",
+      "prueba"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkje.ɾo a.ˈθeɾ ˈu.na ˈkla.se de ˈpɾwe.βa/",
+    "portuguesePhonetic": "[KIÊ-rô a-THÊR U-na KLA-sê dê PRUÊ-ba]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_74",
+    "word": "¿Podría explicarme cuánto cuesta la cuota mensual?",
+    "translation": "Poderia me explicar quanto custa a mensalidade?",
+    "syllables": [
+      "Podría",
+      "explicarme",
+      "cuánto",
+      "cuesta",
+      "la",
+      "cuota",
+      "mensual"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/po.ˈðɾi.a eks.pli.ˈkaɾ.me ˈkwan.to ˈkwes.ta la ˈkwo.ta men.ˈswal/",
+    "portuguesePhonetic": "[pô-DRI-a êks-pli-KAR-mê KUAN-tô KUÊS-ta la KUÔ-ta mên-SUAL?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_75",
+    "word": "Mi esposa también quiere matricularse en este gimnasio.",
+    "translation": "Minha esposa também quer se matricular nesta academia.",
+    "syllables": [
+      "Mi",
+      "esposa",
+      "también",
+      "quiere",
+      "matricularse",
+      "en",
+      "este",
+      "gimnasio"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mi es.ˈpo.sa tam.ˈbjen ˈkje.ɾe ma.tɾi.ku.ˈlaɾ.se en ˈes.te xim.ˈna.sjo/",
+    "portuguesePhonetic": "[mi ês-PÔ-sa tam-BIÊN KIÊ-rê ma-tri-ku-LAR-sê ên ÊS-tê rrim-NA-siô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_76",
+    "word": "¿Podemos pagar después de la clase?",
+    "translation": "Podemos pagar depois da aula?",
+    "syllables": [
+      "Podemos",
+      "pagar",
+      "después",
+      "de",
+      "la",
+      "clase"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/po.ˈðe.mos pa.ˈgaɾ des.ˈpwes de la ˈkla.se/",
+    "portuguesePhonetic": "[pô-DÊ-môs pa-GAR dês-PUÊS dê la KLA-sê?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_77",
+    "word": "Nuestra casa está cerca de la estación, pero lejos del supermercado.",
+    "translation": "Nossa casa fica perto da estação, mas longe do supermercado.",
+    "syllables": [
+      "Nuestra",
+      "casa",
+      "está",
+      "cerca",
+      "de",
+      "la",
+      "estación",
+      "pero",
+      "lejos",
+      "del",
+      "supermercado"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈnwes.tɾa ˈka.sa es.ˈta ˈθeɾ.ka de la es.ta.ˈθjon ˈpe.ɾo ˈle.xos del su.peɾ.meɾ.ˈka.ðo/",
+    "portuguesePhonetic": "[NUÊS-tra KA-sa ês-TA THÊR-ka dê la ês-ta-THIÔN, PÊ-rô LÊ-rrôs dêl su-pêr-mêr-KA-dô]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_78",
+    "word": "Mis hermanos están en casa y van a cocinar hoy.",
+    "translation": "Meus irmãos estão em casa e vão cozinhar hoje.",
+    "syllables": [
+      "Mis",
+      "hermanos",
+      "están",
+      "en",
+      "casa",
+      "y",
+      "van",
+      "a",
+      "cocinar",
+      "hoy"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mis eɾ.ˈma.nos es.ˈtan en ˈka.sa i ban a ko.θi.ˈnaɾ oj/",
+    "portuguesePhonetic": "[mis êr-MA-nôs ês-TAN ên KA-sa i BAN a kô-thi-NAR ÓI]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_79",
+    "word": "Mañana mi esposa va a trabajar por la mañana.",
+    "translation": "Amanhã minha esposa vai trabalhar pela manhã.",
+    "syllables": [
+      "Mañana",
+      "mi",
+      "esposa",
+      "va",
+      "a",
+      "trabajar",
+      "por",
+      "la",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ma.ˈɲa.na mi es.ˈpo.sa ba a tɾa.βa.ˈxaɾ poɾ la ma.ˈɲa.na/",
+    "portuguesePhonetic": "[ma-NHA-na mi ês-PÔ-sa BA a tra-ba-RRAR pôr la ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_80",
+    "word": "¿Te gusta estudiar español por la noche?",
+    "translation": "Você gosta de estudar espanhol à noite?",
+    "syllables": [
+      "Te",
+      "gusta",
+      "estudiar",
+      "español",
+      "por",
+      "la",
+      "noche"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/te ˈgus.ta es.tu.ˈðjaɾ es.pa.ˈɲol poɾ la ˈno.tʃe/",
+    "portuguesePhonetic": "[tê GUS-ta ês-tu-DIAR ês-pa-NHÔL pôr la NÔ-tchê?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_81",
+    "word": "Me gustan los restaurantes españoles, pero prefiero comer en casa.",
+    "translation": "Gosto dos restaurantes espanhóis, mas prefiro comer em casa.",
+    "syllables": [
+      "Me",
+      "gustan",
+      "los",
+      "restaurantes",
+      "españoles",
+      "pero",
+      "prefiero",
+      "comer",
+      "en",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/me ˈgus.tan los res.tau.ˈɾan.tes es.pa.ˈɲo.les ˈpe.ɾo pɾe.ˈfje.ɾo ko.ˈmeɾ en ˈka.sa/",
+    "portuguesePhonetic": "[mê GUS-tan lôs rrês-tau-RAN-tês ês-pa-NHÔ-lês, PÊ-rô prê-FIÊ-rô kô-MÊR ên KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_82",
+    "word": "¿Cuánto cuestan tres cafés y dos tostadas?",
+    "translation": "Quanto custam três cafés e duas torradas?",
+    "syllables": [
+      "Cuánto",
+      "cuestan",
+      "tres",
+      "cafés",
+      "y",
+      "dos",
+      "tostadas"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkwan.to ˈkwes.tan tɾes ka.ˈfes i dos tos.ˈta.ðas/",
+    "portuguesePhonetic": "[KUAN-tô KUÊS-tan três ka-FÉS i dôs tôs-TA-das?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_83",
+    "word": "Después del gimnasio, vamos a volver a casa a pie.",
+    "translation": "Depois da academia, vamos voltar para casa a pé.",
+    "syllables": [
+      "Después",
+      "del",
+      "gimnasio",
+      "vamos",
+      "a",
+      "volver",
+      "a",
+      "casa",
+      "a",
+      "pie"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/des.ˈpwes del xim.ˈna.sjo ˈba.mos a bol.ˈβeɾ a ˈka.sa a pje/",
+    "portuguesePhonetic": "[dês-PUÊS dêl rrim-NA-siô, BA-môs a bôl-BÊR a KA-sa a PIÊ]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_84",
+    "word": "¿Tus amigos viven en España?",
+    "translation": "Seus amigos moram na Espanha?",
+    "syllables": [
+      "Tus",
+      "amigos",
+      "viven",
+      "en",
+      "España"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/tus a.ˈmi.gos ˈbi.βen en es.ˈpa.ɲa/",
+    "portuguesePhonetic": "[tus a-MI-gôs BI-bên ên ês-PA-nha?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_85",
+    "word": "Quiero matricularme en este gimnasio. ¿Podría ayudarme?",
+    "translation": "Quero me matricular nesta academia. Poderia me ajudar?",
+    "syllables": [
+      "Quiero",
+      "matricularme",
+      "en",
+      "este",
+      "gimnasio",
+      "Podría",
+      "ayudarme"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkje.ɾo ma.tɾi.ku.ˈlaɾ.me en ˈes.te xim.ˈna.sjo po.ˈðɾi.a a.ʝu.ˈðaɾ.me/",
+    "portuguesePhonetic": "[KIÊ-rô ma-tri-ku-LAR-mê ên ÊS-tê rrim-NA-siô. Pô-DRI-a a-iu-DAR-mê?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_86",
+    "word": "¿Podemos hacer una clase de prueba antes de pagar la cuota mensual?",
+    "translation": "Podemos fazer uma aula de teste antes de pagar a mensalidade?",
+    "syllables": [
+      "Podemos",
+      "hacer",
+      "una",
+      "clase",
+      "de",
+      "prueba",
+      "antes",
+      "de",
+      "pagar",
+      "la",
+      "cuota",
+      "mensual"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/po.ˈðe.mos a.ˈθeɾ ˈu.na ˈkla.se de ˈpɾwe.βa ˈan.tes de pa.ˈgaɾ la ˈkwo.ta men.ˈswal/",
+    "portuguesePhonetic": "[pô-DÊ-môs a-THÊR U-na KLA-sê dê PRUÊ-ba AN-tês dê pa-GAR la KUÔ-ta mên-SUAL?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_87",
+    "word": "Mis amigos van a cocinar mañana.",
+    "translation": "Meus amigos vão cozinhar amanhã.",
+    "syllables": [
+      "Mis",
+      "amigos",
+      "van",
+      "a",
+      "cocinar",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/mis a.ˈmi.gos ban a ko.θi.ˈnaɾ ma.ˈɲa.na/",
+    "portuguesePhonetic": "[mis a-MI-gôs BAN a kô-thi-NAR ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_88",
+    "word": "Después del trabajo, vamos a estudiar español.",
+    "translation": "Depois do trabalho, vamos estudar espanhol.",
+    "syllables": [
+      "Después",
+      "del",
+      "trabajo",
+      "vamos",
+      "a",
+      "estudiar",
+      "español"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/des.ˈpwes del tɾa.ˈβa.xo ˈba.mos a es.tu.ˈðjaɾ es.pa.ˈɲol/",
+    "portuguesePhonetic": "[dês-PUÊS dêl tra-BA-rrô, BA-môs a ês-tu-DIAR ês-pa-NHÔL]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_89",
+    "word": "Me gustan las tostadas de este restaurante.",
+    "translation": "Gosto das torradas deste restaurante.",
+    "syllables": [
+      "Me",
+      "gustan",
+      "las",
+      "tostadas",
+      "de",
+      "este",
+      "restaurante"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/me ˈgus.tan las tos.ˈta.ðas de ˈes.te res.tau.ˈɾan.te/",
+    "portuguesePhonetic": "[mê GUS-tan las tôs-TA-das dê ÊS-tê rrês-tau-RAN-tê]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_90",
+    "word": "¿A tus hermanos les gusta entrenar?",
+    "translation": "Seus irmãos gostam de treinar?",
+    "syllables": [
+      "A",
+      "tus",
+      "hermanos",
+      "les",
+      "gusta",
+      "entrenar"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/a tus eɾ.ˈma.nos les ˈgus.ta en.tɾe.ˈnaɾ/",
+    "portuguesePhonetic": "[a tus êr-MA-nôs lês GUS-ta ên-trê-NAR?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_91",
+    "word": "¿Podría ayudarme a pagar la cuota mensual?",
+    "translation": "Poderia me ajudar a pagar a mensalidade?",
+    "syllables": [
+      "Podría",
+      "ayudarme",
+      "a",
+      "pagar",
+      "la",
+      "cuota",
+      "mensual"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/po.ˈðɾi.a a.ʝu.ˈðaɾ.me a pa.ˈgaɾ la ˈkwo.ta men.ˈswal/",
+    "portuguesePhonetic": "[pô-DRI-a a-iu-DAR-mê a pa-GAR la KUÔ-ta mên-SUAL?]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_92",
+    "word": "Me gustan las tostadas.",
+    "translation": "Gosto das torradas.",
+    "syllables": [
+      "Me",
+      "gustan",
+      "las",
+      "tostadas"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/me ˈgus.tan las tos.ˈta.ðas/",
+    "portuguesePhonetic": "[mê GUS-tan las tôs-TA-das]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_93",
+    "word": "A mis hermanos les gusta caminar.",
+    "translation": "Meus irmãos gostam de caminhar.",
+    "syllables": [
+      "A",
+      "mis",
+      "hermanos",
+      "les",
+      "gusta",
+      "caminar"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/a mis eɾ.ˈma.nos les ˈgus.ta ka.mi.ˈnaɾ/",
+    "portuguesePhonetic": "[a mis êr-MA-nôs lês GUS-ta ka-mi-NAR]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_94",
+    "word": "A mi esposa le gustan los restaurantes españoles.",
+    "translation": "Minha esposa gosta dos restaurantes espanhóis.",
+    "syllables": [
+      "A",
+      "mi",
+      "esposa",
+      "le",
+      "gustan",
+      "los",
+      "restaurantes",
+      "españoles"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/a mi es.ˈpo.sa le ˈgus.tan los res.tau.ˈɾan.tes es.pa.ˈɲo.les/",
+    "portuguesePhonetic": "[a mi ês-PÔ-sa lê GUS-tan lôs rrês-tau-RAN-tês ês-pa-NHÔ-lês]"
+  },
+  {
+    "id": "evaluacion_ciclo_1_parte_1_es_id_95",
+    "word": "¿Podría ayudarme a pagar la clase?",
+    "translation": "Poderia me ajudar a pagar a aula?",
+    "syllables": [
+      "Podría",
+      "ayudarme",
+      "a",
+      "pagar",
+      "la",
+      "clase"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/po.ˈðɾi.a a.ʝu.ˈðaɾ.me a pa.ˈgaɾ la ˈkla.se/",
+    "portuguesePhonetic": "[pô-DRI-a a-iu-DAR-mê a pa-GAR la KLA-sê?]"
+  }
+]

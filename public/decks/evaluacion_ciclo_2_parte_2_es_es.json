@@ -1,0 +1,1457 @@
+[
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_1",
+    "word": "La manilla de la puerta está floja.",
+    "translation": "A maçaneta da porta está frouxa.",
+    "syllables": [
+      "La",
+      "manilla",
+      "de",
+      "la",
+      "puerta",
+      "está",
+      "floja"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/la ma.ˈni.ʎa de la ˈpweɾ.ta es.ˈta ˈflo.xa/",
+    "portuguesePhonetic": "[la ma-NÍ-lha dê la PUÊR-ta ês-TA FLÔ-rra]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_2",
+    "word": "La llave no cierra la puerta.",
+    "translation": "A chave não fecha a porta.",
+    "syllables": [
+      "La",
+      "llave",
+      "no",
+      "cierra",
+      "la",
+      "puerta"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/la ˈʎa.βe no ˈθje.ra la ˈpweɾ.ta/",
+    "portuguesePhonetic": "[la LHA-bê nô THIÊ-rra la PUÊR-ta]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_3",
+    "word": "Hay una cucaracha en el baño.",
+    "translation": "Tem uma barata no banheiro.",
+    "syllables": [
+      "Hay",
+      "una",
+      "cucaracha",
+      "en",
+      "el",
+      "baño"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/aj ˈu.na ku.ka.ˈɾa.tʃa en el ˈba.ɲo/",
+    "portuguesePhonetic": "[ái U-na ku-ka-RA-tcha ên êl BA-nhô]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_4",
+    "word": "¿Puedes revisar el enchufe, por favor?",
+    "translation": "Pode verificar a tomada, por favor?",
+    "syllables": [
+      "Puedes",
+      "revisar",
+      "el",
+      "enchufe",
+      "por",
+      "favor"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈpwe.ðes re.βi.ˈsaɾ el en.ˈtʃu.fe poɾ fa.ˈβoɾ/",
+    "portuguesePhonetic": "[PUÊ-dês rê-bi-SAR êl ên-TCHU-fê, pôr fa-BÔR]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_5",
+    "word": "Nos gustaría saber cuándo podéis venir.",
+    "translation": "Gostaríamos de saber quando vocês podem vir.",
+    "syllables": [
+      "Nos",
+      "gustaría",
+      "saber",
+      "cuándo",
+      "podéis",
+      "venir"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/nos ɣus.ta.ˈɾi.a sa.ˈβeɾ ˈkwan.do po.ˈðejs be.ˈniɾ/",
+    "portuguesePhonetic": "[nôs gus-ta-RÍ-a sa-BÊR KUAN-dô pô-DÊIS bê-NIR]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_6",
+    "word": "Mañana vamos a quedarnos en casa para esperar al técnico.",
+    "translation": "Amanhã vamos ficar em casa para esperar o técnico.",
+    "syllables": [
+      "Mañana",
+      "vamos",
+      "a",
+      "quedarnos",
+      "en",
+      "casa",
+      "para",
+      "esperar",
+      "al",
+      "técnico"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ma.ˈɲa.na ˈba.mos a ke.ˈðaɾ.nos en ˈka.sa ˈpa.ɾa es.pe.ˈɾaɾ al ˈtek.ni.ko/",
+    "portuguesePhonetic": "[ma-NHA-na BA-môs a kê-DAR-nôs ên KA-sa PA-ra ês-pê-RAR al TÉK-ni-kô]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_7",
+    "word": "No consigo cerrar la puerta con llave.",
+    "translation": "Não consigo trancar a porta com a chave.",
+    "syllables": [
+      "No",
+      "consigo",
+      "cerrar",
+      "la",
+      "puerta",
+      "con",
+      "llave"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/no kon.ˈsi.ɣo θe.ˈraɾ la ˈpweɾ.ta kon ˈʎa.βe/",
+    "portuguesePhonetic": "[nô kôn-SÍ-gô thê-RRAR la PUÊR-ta kôn LHA-bê]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_8",
+    "word": "Nos gustaría saber si podrías venir mañana.",
+    "translation": "Gostaríamos de saber se você poderia vir amanhã.",
+    "syllables": [
+      "Nos",
+      "gustaría",
+      "saber",
+      "si",
+      "podrías",
+      "venir",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/nos ɣus.ta.ˈɾi.a sa.ˈβeɾ si po.ˈðɾi.as be.ˈniɾ ma.ˈɲa.na/",
+    "portuguesePhonetic": "[nôs gus-ta-RÍ-a sa-BÊR si pô-DRÍ-as bê-NIR ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_9",
+    "word": "Nos gustaría saber si puedes venir mañana.",
+    "translation": "Gostaríamos de saber se você pode vir amanhã.",
+    "syllables": [
+      "Nos",
+      "gustaría",
+      "saber",
+      "si",
+      "puedes",
+      "venir",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/nos ɣus.ta.ˈɾi.a sa.ˈβeɾ si ˈpwe.ðes be.ˈniɾ ma.ˈɲa.na/",
+    "portuguesePhonetic": "[nôs gus-ta-RÍ-a sa-BÊR si PUÊ-dês bê-NIR ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_10",
+    "word": "Vamos a quedarnos en casa a esperar al técnico.",
+    "translation": "Vamos ficar em casa esperando o técnico.",
+    "syllables": [
+      "Vamos",
+      "a",
+      "quedarnos",
+      "en",
+      "casa",
+      "a",
+      "esperar",
+      "al",
+      "técnico"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈba.mos a ke.ˈðaɾ.nos en ˈka.sa a es.pe.ˈɾaɾ al ˈtek.ni.ko/",
+    "portuguesePhonetic": "[BA-môs a kê-DAR-nôs ên KA-sa a ês-pê-RAR al TÉK-ni-kô]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_11",
+    "word": "¿Dónde está la estación de metro más cercana?",
+    "translation": "Onde fica a estação de metrô mais próxima?",
+    "syllables": [
+      "Dónde",
+      "está",
+      "la",
+      "estación",
+      "de",
+      "metro",
+      "más",
+      "cercana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈdon.de es.ˈta la es.ta.ˈθjon de ˈme.tɾo mas θeɾ.ˈka.na/",
+    "portuguesePhonetic": "[DÔN-dê ês-TA la ês-ta-THIÔN dê MÊ-trô más thêr-KA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_12",
+    "word": "¿Qué estación de metro está más cerca?",
+    "translation": "Qual estação de metrô fica mais perto?",
+    "syllables": [
+      "Qué",
+      "estación",
+      "de",
+      "metro",
+      "está",
+      "más",
+      "cerca"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ke es.ta.ˈθjon de ˈme.tɾo es.ˈta mas ˈθeɾ.ka/",
+    "portuguesePhonetic": "[kê ês-ta-THIÔN dê MÊ-trô ês-TA más THÊR-ka]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_13",
+    "word": "Quiero ir al centro de la ciudad.",
+    "translation": "Quero ir ao centro da cidade.",
+    "syllables": [
+      "Quiero",
+      "ir",
+      "al",
+      "centro",
+      "de",
+      "la",
+      "ciudad"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkje.ɾo iɾ al ˈθen.tɾo de la θju.ˈðað/",
+    "portuguesePhonetic": "[KIÊ-rô ir al THÊN-trô dê la thiu-DAD]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_14",
+    "word": "¿Necesito cambiar de línea?",
+    "translation": "Preciso trocar de linha?",
+    "syllables": [
+      "Necesito",
+      "cambiar",
+      "de",
+      "línea"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ne.θe.ˈsi.to kam.ˈbjaɾ de ˈli.ne.a/",
+    "portuguesePhonetic": "[nê-thê-SÍ-tô kam-BIAR dê LÍ-nê-a]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_15",
+    "word": "¿Cuánto tiempo dura el viaje?",
+    "translation": "Quanto tempo dura a viagem?",
+    "syllables": [
+      "Cuánto",
+      "tiempo",
+      "dura",
+      "el",
+      "viaje"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkwan.to ˈtjem.po ˈdu.ɾa el ˈbja.xe/",
+    "portuguesePhonetic": "[KUAN-tô TIÊM-pô DU-ra êl BIA-rrê]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_16",
+    "word": "¿Cuánto se tarda en llegar?",
+    "translation": "Quanto tempo leva para chegar?",
+    "syllables": [
+      "Cuánto",
+      "se",
+      "tarda",
+      "en",
+      "llegar"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkwan.to se ˈtaɾ.ða en ʎe.ˈɣaɾ/",
+    "portuguesePhonetic": "[KUAN-tô sê TAR-da ên lhê-GAR]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_17",
+    "word": "¿Podrías avisarme cuando lleguemos?",
+    "translation": "Você poderia me avisar quando chegarmos?",
+    "syllables": [
+      "Podrías",
+      "avisarme",
+      "cuando",
+      "lleguemos"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/po.ˈðɾi.as a.βi.ˈsaɾ.me ˈkwan.do ʎe.ˈɣe.mos/",
+    "portuguesePhonetic": "[pô-DRÍ-as a-bi-SAR-mê KUAN-dô lhê-GUÊ-môs]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_18",
+    "word": "Si perdemos el metro, vamos a coger el autobús.",
+    "translation": "Se perdermos o metrô, vamos pegar o ônibus.",
+    "syllables": [
+      "Si",
+      "perdemos",
+      "el",
+      "metro",
+      "vamos",
+      "a",
+      "coger",
+      "el",
+      "autobús"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/si peɾ.ˈðe.mos el ˈme.tɾo ˈba.mos a ko.ˈxeɾ el aw.to.ˈβus/",
+    "portuguesePhonetic": "[si pêr-DÊ-môs êl MÊ-trô, BA-môs a kô-RRÊR êl au-tô-BÚS]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_19",
+    "word": "Si perdemos el metro, vamos a coger un taxi.",
+    "translation": "Se perdermos o metrô, vamos pegar um táxi.",
+    "syllables": [
+      "Si",
+      "perdemos",
+      "el",
+      "metro",
+      "vamos",
+      "a",
+      "coger",
+      "un",
+      "taxi"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/si peɾ.ˈðe.mos el ˈme.tɾo ˈba.mos a ko.ˈxeɾ un ˈtak.si/",
+    "portuguesePhonetic": "[si pêr-DÊ-môs êl MÊ-trô, BA-môs a kô-RRÊR un TAK-si]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_20",
+    "word": "Hoy voy al centro de la ciudad en metro con mi esposa.",
+    "translation": "Hoje vou ao centro da cidade de metrô com minha esposa.",
+    "syllables": [
+      "Hoy",
+      "voy",
+      "al",
+      "centro",
+      "de",
+      "la",
+      "ciudad",
+      "en",
+      "metro",
+      "con",
+      "mi",
+      "esposa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/oj boj al ˈθen.tɾo de la θju.ˈðað em ˈme.tɾo kom mi es.ˈpo.sa/",
+    "portuguesePhonetic": "[ói bói al THÊN-trô dê la thiu-DAD ên MÊ-trô kôn mi ês-PÔ-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_21",
+    "word": "Vamos a ir juntos a buscar un restaurante que sirva paella.",
+    "translation": "Vamos juntos procurar um restaurante que sirva paella.",
+    "syllables": [
+      "Vamos",
+      "a",
+      "ir",
+      "juntos",
+      "a",
+      "buscar",
+      "un",
+      "restaurante",
+      "que",
+      "sirva",
+      "paella"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈba.mos a iɾ ˈxun.tos a bus.ˈkaɾ un res.taw.ˈɾan.te ke ˈsiɾ.βa pa.ˈe.ʎa/",
+    "portuguesePhonetic": "[BA-môs a ir RRUN-tôs a bus-KAR un rês-tau-RAN-tê kê SIR-ba pa-Ê-lha]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_22",
+    "word": "¿Tú quieres tomar un café conmigo mañana?",
+    "translation": "Você quer tomar um café comigo amanhã?",
+    "syllables": [
+      "Tú",
+      "quieres",
+      "tomar",
+      "un",
+      "café",
+      "conmigo",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/tu ˈkje.ɾes to.ˈmaɾ uŋ ka.ˈfe kom.ˈmi.ɣo ma.ˈɲa.na/",
+    "portuguesePhonetic": "[tú KIÊ-rês tô-MAR un ka-FÊ kôn-MÍ-gô ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_23",
+    "word": "Si mi esposa tiene tiempo, vamos a pasear juntos.",
+    "translation": "Se minha esposa tiver tempo, vamos passear juntos.",
+    "syllables": [
+      "Si",
+      "mi",
+      "esposa",
+      "tiene",
+      "tiempo",
+      "vamos",
+      "a",
+      "pasear",
+      "juntos"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/si mi es.ˈpo.sa ˈtje.ne ˈtjem.po ˈba.mos a pa.se.ˈaɾ ˈxun.tos/",
+    "portuguesePhonetic": "[si mi ês-PÔ-sa TIÊ-nê TIÊM-pô, BA-môs a pa-sê-AR RRUN-tôs]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_24",
+    "word": "Podemos encontrarnos en la entrada de la estación.",
+    "translation": "Podemos nos encontrar na entrada da estação.",
+    "syllables": [
+      "Podemos",
+      "encontrarnos",
+      "en",
+      "la",
+      "entrada",
+      "de",
+      "la",
+      "estación"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/po.ˈðe.mos eŋ.kon.ˈtɾaɾ.nos en la en.ˈtɾa.ða de la es.ta.ˈθjon/",
+    "portuguesePhonetic": "[pô-DÊ-môs ên-kôn-TRAR-nôs ên la ên-TRA-da dê la ês-ta-THIÔN]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_25",
+    "word": "Nos podemos encontrar en la entrada de la estación.",
+    "translation": "Podemos nos encontrar na entrada da estação.",
+    "syllables": [
+      "Nos",
+      "podemos",
+      "encontrar",
+      "en",
+      "la",
+      "entrada",
+      "de",
+      "la",
+      "estación"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/nos po.ˈðe.mos eŋ.kon.ˈtɾaɾ en la en.ˈtɾa.ða de la es.ta.ˈθjon/",
+    "portuguesePhonetic": "[nôs pô-DÊ-môs ên-kôn-TRAR ên la ên-TRA-da dê la ês-ta-THIÔN]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_26",
+    "word": "Prefiero salir por la tarde.",
+    "translation": "Prefiro sair à tarde.",
+    "syllables": [
+      "Prefiero",
+      "salir",
+      "por",
+      "la",
+      "tarde"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/pɾe.ˈfje.ɾo sa.ˈliɾ poɾ la ˈtaɾ.ðe/",
+    "portuguesePhonetic": "[prê-FIÊ-rô sa-LIR pôr la TAR-dê]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_27",
+    "word": "¿Qué hora te viene mejor?",
+    "translation": "Que horário fica melhor para você?",
+    "syllables": [
+      "Qué",
+      "hora",
+      "te",
+      "viene",
+      "mejor"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ke ˈo.ɾa te ˈbje.ne me.ˈxoɾ/",
+    "portuguesePhonetic": "[kê Ô-ra tê BIÊ-nê mê-RRÔR]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_28",
+    "word": "¿Tú quieres pasear conmigo mañana?",
+    "translation": "Você quer passear comigo amanhã?",
+    "syllables": [
+      "Tú",
+      "quieres",
+      "pasear",
+      "conmigo",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/tu ˈkje.ɾes pa.se.ˈaɾ kom.ˈmi.ɣo ma.ˈɲa.na/",
+    "portuguesePhonetic": "[tú KIÊ-rês pa-sê-AR kôn-MÍ-gô ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_29",
+    "word": "Podemos encontrarnos a las cinco.",
+    "translation": "Podemos nos encontrar às cinco.",
+    "syllables": [
+      "Podemos",
+      "encontrarnos",
+      "a",
+      "las",
+      "cinco"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/po.ˈðe.mos eŋ.kon.ˈtɾaɾ.nos a las ˈθiŋ.ko/",
+    "portuguesePhonetic": "[pô-DÊ-môs ên-kôn-TRAR-nôs a las THÍN-kô]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_30",
+    "word": "Hola, quiero cenar fuera hoy.",
+    "translation": "Olá, quero jantar fora hoje.",
+    "syllables": [
+      "Hola",
+      "quiero",
+      "cenar",
+      "fuera",
+      "hoy"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈo.la ˈkje.ɾo θe.ˈnaɾ ˈfwe.ɾa oj/",
+    "portuguesePhonetic": "[Ô-la, KIÊ-rô thê-NAR FUÊ-ra ói]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_31",
+    "word": "Podríamos ir al nuevo restaurante que está cerca de nuestra casa sobre las diez.",
+    "translation": "Poderíamos ir ao novo restaurante que fica perto da nossa casa por volta das dez.",
+    "syllables": [
+      "Podríamos",
+      "ir",
+      "al",
+      "nuevo",
+      "restaurante",
+      "que",
+      "está",
+      "cerca",
+      "de",
+      "nuestra",
+      "casa",
+      "sobre",
+      "las",
+      "diez"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/po.ˈðɾi.a.mos iɾ al ˈnwe.βo res.taw.ˈɾan.te ke es.ˈta ˈθeɾ.ka de ˈnwes.tɾa ˈka.sa ˈso.βɾe las djeθ/",
+    "portuguesePhonetic": "[pô-DRÍ-a-môs ir al NUÊ-bô rês-tau-RAN-tê kê ês-TA THÊR-ka dê NUÊS-tra KA-sa SÔ-brê las diêth]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_32",
+    "word": "Podemos encontrarnos en la plaza central.",
+    "translation": "Podemos nos encontrar na praça central.",
+    "syllables": [
+      "Podemos",
+      "encontrarnos",
+      "en",
+      "la",
+      "plaza",
+      "central"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/po.ˈðe.mos eŋ.kon.ˈtɾaɾ.nos en la ˈpla.θa θen.ˈtɾal/",
+    "portuguesePhonetic": "[pô-DÊ-môs ên-kôn-TRAR-nôs ên la PLA-tha thên-TRAL]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_33",
+    "word": "Antes, yo vivía en Brasil, pero ahora vivo en España.",
+    "translation": "Antes, eu morava no Brasil, mas agora moro na Espanha.",
+    "syllables": [
+      "Antes",
+      "yo",
+      "vivía",
+      "en",
+      "Brasil",
+      "pero",
+      "ahora",
+      "vivo",
+      "en",
+      "España"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈan.tes ʝo bi.ˈβi.a em bɾa.ˈsil ˈpe.ɾo a.ˈo.ɾa ˈbi.βo en es.ˈpa.ɲa/",
+    "portuguesePhonetic": "[AN-tês, iô bi-BÍ-a ên bra-SÍL, PÊ-rô a-Ô-ra BÍ-bô ên ês-PA-nha]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_34",
+    "word": "Cuando era niño, jugaba con mis hermanos.",
+    "translation": "Quando eu era criança, brincava com meus irmãos.",
+    "syllables": [
+      "Cuando",
+      "era",
+      "niño",
+      "jugaba",
+      "con",
+      "mis",
+      "hermanos"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkwan.do ˈe.ɾa ˈni.ɲo xu.ˈɣa.βa kom mis eɾ.ˈma.nos/",
+    "portuguesePhonetic": "[KUAN-dô É-ra NÍ-nhô, rru-GA-ba kôn mis êr-MA-nôs]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_35",
+    "word": "Antes, mi esposa trabajaba por la mañana; ahora trabaja por la tarde.",
+    "translation": "Antes, minha esposa trabalhava pela manhã; agora trabalha à tarde.",
+    "syllables": [
+      "Antes",
+      "mi",
+      "esposa",
+      "trabajaba",
+      "por",
+      "la",
+      "mañana",
+      "ahora",
+      "trabaja",
+      "por",
+      "la",
+      "tarde"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈan.tes mi es.ˈpo.sa tɾa.βa.ˈxa.βa poɾ la ma.ˈɲa.na a.ˈo.ɾa tɾa.ˈβa.xa poɾ la ˈtaɾ.ðe/",
+    "portuguesePhonetic": "[AN-tês, mi ês-PÔ-sa tra-ba-RRA-ba pôr la ma-NHA-na; a-Ô-ra tra-BA-rra pôr la TAR-dê]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_36",
+    "word": "Ayer fuimos a un restaurante, pero normalmente cenamos en casa.",
+    "translation": "Ontem fomos a um restaurante, mas normalmente jantamos em casa.",
+    "syllables": [
+      "Ayer",
+      "fuimos",
+      "a",
+      "un",
+      "restaurante",
+      "pero",
+      "normalmente",
+      "cenamos",
+      "en",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/a.ˈʝeɾ ˈfwi.mos a un res.taw.ˈɾan.te ˈpe.ɾo noɾ.mal.ˈmen.te θe.ˈna.mos en ˈka.sa/",
+    "portuguesePhonetic": "[a-IÊR FUÍ-môs a un rês-tau-RAN-tê, PÊ-rô nôr-mal-MÊN-tê thê-NA-môs ên KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_37",
+    "word": "Antes, yo no estudiaba español todos los días; ahora estudio por la mañana.",
+    "translation": "Antes, eu não estudava espanhol todos os dias; agora estudo pela manhã.",
+    "syllables": [
+      "Antes",
+      "yo",
+      "no",
+      "estudiaba",
+      "español",
+      "todos",
+      "los",
+      "días",
+      "ahora",
+      "estudio",
+      "por",
+      "la",
+      "mañana"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈan.tes ʝo no es.tu.ˈðja.βa es.pa.ˈɲol ˈto.ðos los ˈdi.as a.ˈo.ɾa es.ˈtu.ðjo poɾ la ma.ˈɲa.na/",
+    "portuguesePhonetic": "[AN-tês, iô nô ês-tu-DIA-ba ês-pa-NHÓL TÔ-dôs lôs DÍ-as; a-Ô-ra ês-TU-diô pôr la ma-NHA-na]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_38",
+    "word": "Antes, yo trabajaba por la tarde y estudiaba por la noche.",
+    "translation": "Antes, eu trabalhava à tarde e estudava à noite.",
+    "syllables": [
+      "Antes",
+      "yo",
+      "trabajaba",
+      "por",
+      "la",
+      "tarde",
+      "y",
+      "estudiaba",
+      "por",
+      "la",
+      "noche"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈan.tes ʝo tɾa.βa.ˈxa.βa poɾ la ˈtaɾ.ðe i es.tu.ˈðja.βa poɾ la ˈno.tʃe/",
+    "portuguesePhonetic": "[AN-tês, iô tra-ba-RRA-ba pôr la TAR-dê i ês-tu-DIA-ba pôr la NÔ-tchê]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_39",
+    "word": "Cuando vivíamos en Brasil, íbamos al gimnasio juntos.",
+    "translation": "Quando morávamos no Brasil, íamos à academia juntos.",
+    "syllables": [
+      "Cuando",
+      "vivíamos",
+      "en",
+      "Brasil",
+      "íbamos",
+      "al",
+      "gimnasio",
+      "juntos"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkwan.do bi.ˈβi.a.mos em bɾa.ˈsil ˈi.βa.mos al xim.ˈna.sjo ˈxun.tos/",
+    "portuguesePhonetic": "[KUAN-dô bi-BÍ-a-môs ên bra-SÍL, Í-ba-môs al rrim-NA-siô RRUN-tôs]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_40",
+    "word": "Antes, yo trabajaba en Brasil, pero ahora no estoy trabajando en España.",
+    "translation": "Antes, eu trabalhava no Brasil, mas agora não estou trabalhando na Espanha.",
+    "syllables": [
+      "Antes",
+      "yo",
+      "trabajaba",
+      "en",
+      "Brasil",
+      "pero",
+      "ahora",
+      "no",
+      "estoy",
+      "trabajando",
+      "en",
+      "España"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈan.tes ʝo tɾa.βa.ˈxa.βa em bɾa.ˈsil ˈpe.ɾo a.ˈo.ɾa no es.ˈtoj tɾa.βa.ˈxan.do en es.ˈpa.ɲa/",
+    "portuguesePhonetic": "[AN-tês, iô tra-ba-RRA-ba ên bra-SÍL, PÊ-rô a-Ô-ra nô ês-TÓI tra-ba-RRAN-dô ên ês-PA-nha]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_41",
+    "word": "Soy brasileño y vivo en España.",
+    "translation": "Sou brasileiro e moro na Espanha.",
+    "syllables": [
+      "Soy",
+      "brasileño",
+      "y",
+      "vivo",
+      "en",
+      "España"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/soj bɾa.si.ˈle.ɲo i ˈbi.βo en es.ˈpa.ɲa/",
+    "portuguesePhonetic": "[sói bra-si-LÊ-nhô i BÍ-bô ên ês-PA-nha]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_42",
+    "word": "Tengo más de dieciocho años de experiencia en tecnología de la información.",
+    "translation": "Tenho mais de dezoito anos de experiência em tecnologia da informação.",
+    "syllables": [
+      "Tengo",
+      "más",
+      "de",
+      "dieciocho",
+      "años",
+      "de",
+      "experiencia",
+      "en",
+      "tecnología",
+      "de",
+      "la",
+      "información"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈteŋ.ɡo mas de dje.θi.ˈo.tʃo ˈa.ɲos de eks.pe.ˈɾjen.θja en tek.no.lo.ˈxi.a de la iɱ.foɾ.ma.ˈθjon/",
+    "portuguesePhonetic": "[TÊN-gô más dê diê-thi-Ô-tchô A-nhôs dê êks-pê-RIÊN-thia ên têk-nô-lô-RRÍ-a dê la in-fôr-ma-THIÔN]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_43",
+    "word": "Trabajaba con redes y seguridad de la información en Brasil.",
+    "translation": "Eu trabalhava com redes e segurança da informação no Brasil.",
+    "syllables": [
+      "Trabajaba",
+      "con",
+      "redes",
+      "y",
+      "seguridad",
+      "de",
+      "la",
+      "información",
+      "en",
+      "Brasil"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/tɾa.βa.ˈxa.βa kon ˈre.ðes i se.ɣu.ɾi.ˈðað de la iɱ.foɾ.ma.ˈθjon em bɾa.ˈsil/",
+    "portuguesePhonetic": "[tra-ba-RRA-ba kôn RÊ-dês i sê-gu-ri-DAD dê la in-fôr-ma-THIÔN ên bra-SÍL]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_44",
+    "word": "Ahora estoy buscando trabajo en el sector de la ciberseguridad.",
+    "translation": "Agora estou procurando trabalho no setor de cibersegurança.",
+    "syllables": [
+      "Ahora",
+      "estoy",
+      "buscando",
+      "trabajo",
+      "en",
+      "el",
+      "sector",
+      "de",
+      "la",
+      "ciberseguridad"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/a.ˈo.ɾa es.ˈtoj bus.ˈkan.do tɾa.ˈβa.xo en el sek.ˈtoɾ de la θi.βeɾ.se.ɣu.ɾi.ˈðað/",
+    "portuguesePhonetic": "[a-Ô-ra ês-TÓI bus-KAN-dô tra-BA-rrô ên êl sêk-TÔR dê la thi-bêr-sê-gu-ri-DAD]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_45",
+    "word": "¿Tú podrías repetir más despacio, por favor?",
+    "translation": "Você poderia repetir mais devagar, por favor?",
+    "syllables": [
+      "Tú",
+      "podrías",
+      "repetir",
+      "más",
+      "despacio",
+      "por",
+      "favor"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/tu po.ˈðɾi.as re.pe.ˈtiɾ mas des.ˈpa.θjo poɾ fa.ˈβoɾ/",
+    "portuguesePhonetic": "[tú pô-DRÍ-as rê-pê-TIR más dês-PA-thiô, pôr fa-BÔR]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_46",
+    "word": "Tengo dieciocho años de experiencia en redes y ciberseguridad.",
+    "translation": "Tenho dezoito anos de experiência em redes e cibersegurança.",
+    "syllables": [
+      "Tengo",
+      "dieciocho",
+      "años",
+      "de",
+      "experiencia",
+      "en",
+      "redes",
+      "y",
+      "ciberseguridad"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈteŋ.ɡo dje.θi.ˈo.tʃo ˈa.ɲos de eks.pe.ˈɾjen.θja en ˈre.ðes i θi.βeɾ.se.ɣu.ɾi.ˈðað/",
+    "portuguesePhonetic": "[TÊN-gô diê-thi-Ô-tchô A-nhôs dê êks-pê-RIÊN-thia ên RÊ-dês i thi-bêr-sê-gu-ri-DAD]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_47",
+    "word": "¿Tú podrías explicarme cómo funciona el equipo?",
+    "translation": "Você poderia me explicar como funciona a equipe?",
+    "syllables": [
+      "Tú",
+      "podrías",
+      "explicarme",
+      "cómo",
+      "funciona",
+      "el",
+      "equipo"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/tu po.ˈðɾi.as eks.pli.ˈkaɾ.me ˈko.mo fun.ˈθjo.na el e.ˈki.po/",
+    "portuguesePhonetic": "[tú pô-DRÍ-as êks-pli-KAR-mê KÔ-mô fun-THIÔ-na êl ê-KÍ-pô]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_48",
+    "word": "Hola, me llamo Leandro y tengo más de dieciocho años de experiencia en entornos tecnológicos.",
+    "translation": "Olá, me chamo Leandro e tenho mais de dezoito anos de experiência em ambientes tecnológicos.",
+    "syllables": [
+      "Hola",
+      "me",
+      "llamo",
+      "Leandro",
+      "y",
+      "tengo",
+      "más",
+      "de",
+      "dieciocho",
+      "años",
+      "de",
+      "experiencia",
+      "en",
+      "entornos",
+      "tecnológicos"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈo.la me ˈʎa.mo le.ˈan.dɾo i ˈteŋ.ɡo mas de dje.θi.ˈo.tʃo ˈa.ɲos de eks.pe.ˈɾjen.θja en en.ˈtoɾ.nos tek.no.ˈlo.xi.kos/",
+    "portuguesePhonetic": "[Ô-la, mê LHA-mô lê-AN-drô i TÊN-gô más dê diê-thi-Ô-tchô A-nhôs dê êks-pê-RIÊN-thia ên ên-TÔR-nôs têk-nô-LÔ-rri-kôs]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_49",
+    "word": "En Brasil, trabajaba con redes y seguridad de la información.",
+    "translation": "No Brasil, eu trabalhava com redes e segurança da informação.",
+    "syllables": [
+      "En",
+      "Brasil",
+      "trabajaba",
+      "con",
+      "redes",
+      "y",
+      "seguridad",
+      "de",
+      "la",
+      "información"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/em bɾa.ˈsil tɾa.βa.ˈxa.βa kon ˈre.ðes i se.ɣu.ɾi.ˈðað de la iɱ.foɾ.ma.ˈθjon/",
+    "portuguesePhonetic": "[ên bra-SÍL, tra-ba-RRA-ba kôn RÊ-dês i sê-gu-ri-DAD dê la in-fôr-ma-THIÔN]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_50",
+    "word": "¿A qué te dedicabas en Brasil y qué tipo de trabajo buscas ahora en España?",
+    "translation": "Com o que você trabalhava no Brasil e que tipo de trabalho procura agora na Espanha?",
+    "syllables": [
+      "A",
+      "qué",
+      "te",
+      "dedicabas",
+      "en",
+      "Brasil",
+      "y",
+      "qué",
+      "tipo",
+      "de",
+      "trabajo",
+      "buscas",
+      "ahora",
+      "en",
+      "España"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/a ke te de.ði.ˈka.βas em bɾa.ˈsil i ke ˈti.po de tɾa.ˈβa.xo ˈbus.kas a.ˈo.ɾa en es.ˈpa.ɲa/",
+    "portuguesePhonetic": "[a kê tê dê-di-KA-bas ên bra-SÍL i kê TÍ-pô dê tra-BA-rrô BUS-kas a-Ô-ra ên ês-PA-nha]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_51",
+    "word": "Me dedicaba a la monitorización y al soporte de entornos tecnológicos de una empresa del sector sanitario en Brasil.",
+    "translation": "Eu trabalhava com monitoramento e suporte de ambientes tecnológicos de uma empresa do setor de saúde no Brasil.",
+    "syllables": [
+      "Me",
+      "dedicaba",
+      "a",
+      "la",
+      "monitorización",
+      "y",
+      "al",
+      "soporte",
+      "de",
+      "entornos",
+      "tecnológicos",
+      "de",
+      "una",
+      "empresa",
+      "del",
+      "sector",
+      "sanitario",
+      "en",
+      "Brasil"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/me de.ði.ˈka.βa a la mo.ni.to.ɾi.θa.ˈθjon i al so.ˈpoɾ.te de en.ˈtoɾ.nos tek.no.ˈlo.xi.kos de ˈu.na em.ˈpɾe.sa del sek.ˈtoɾ sa.ni.ˈta.ɾjo em bɾa.ˈsil/",
+    "portuguesePhonetic": "[mê dê-di-KA-ba a la mô-ni-tô-ri-tha-THIÔN i al sô-PÔR-tê dê ên-TÔR-nôs têk-nô-LÔ-rri-kôs dê U-na êm-PRÊ-sa dêl sêk-TÔR sa-ni-TA-riô ên bra-SÍL]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_52",
+    "word": "Ahora busco trabajo en el mismo sector o en ciberseguridad.",
+    "translation": "Agora procuro trabalho no mesmo setor ou em cibersegurança.",
+    "syllables": [
+      "Ahora",
+      "busco",
+      "trabajo",
+      "en",
+      "el",
+      "mismo",
+      "sector",
+      "o",
+      "en",
+      "ciberseguridad"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/a.ˈo.ɾa ˈbus.ko tɾa.ˈβa.xo en el ˈmiz.mo sek.ˈtoɾ o en θi.βeɾ.se.ɣu.ɾi.ˈðað/",
+    "portuguesePhonetic": "[a-Ô-ra BUS-kô tra-BA-rrô ên êl MIZ-mô sêk-TÔR ô ên thi-bêr-sê-gu-ri-DAD]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_53",
+    "word": "Ahora busco trabajo en la misma área o en ciberseguridad.",
+    "translation": "Agora procuro trabalho na mesma área ou em cibersegurança.",
+    "syllables": [
+      "Ahora",
+      "busco",
+      "trabajo",
+      "en",
+      "la",
+      "misma",
+      "área",
+      "o",
+      "en",
+      "ciberseguridad"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/a.ˈo.ɾa ˈbus.ko tɾa.ˈβa.xo en la ˈmiz.ma ˈa.ɾe.a o en θi.βeɾ.se.ɣu.ɾi.ˈðað/",
+    "portuguesePhonetic": "[a-Ô-ra BUS-kô tra-BA-rrô ên la MIZ-ma A-rê-a ô ên thi-bêr-sê-gu-ri-DAD]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_54",
+    "word": "¿Qué herramientas utilizabas para monitorizar las redes y proteger los sistemas?",
+    "translation": "Quais ferramentas você utilizava para monitorar as redes e proteger os sistemas?",
+    "syllables": [
+      "Qué",
+      "herramientas",
+      "utilizabas",
+      "para",
+      "monitorizar",
+      "las",
+      "redes",
+      "y",
+      "proteger",
+      "los",
+      "sistemas"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ke e.ra.ˈmjen.tas u.ti.li.ˈθa.βas ˈpa.ɾa mo.ni.to.ɾi.ˈθaɾ las ˈre.ðes i pɾo.te.ˈxeɾ los sis.ˈte.mas/",
+    "portuguesePhonetic": "[kê ê-rra-MIÊN-tas u-ti-li-THA-bas PA-ra mô-ni-tô-ri-THAR las RÊ-dês i prô-tê-RRÊR lôs sis-TÊ-mas]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_55",
+    "word": "Usaba Zabbix para monitorizar las redes.",
+    "translation": "Eu usava o Zabbix para monitorar as redes.",
+    "syllables": [
+      "Usaba",
+      "Zabbix",
+      "para",
+      "monitorizar",
+      "las",
+      "redes"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/u.ˈsa.βa ˈθa.βiks ˈpa.ɾa mo.ni.to.ɾi.ˈθaɾ las ˈre.ðes/",
+    "portuguesePhonetic": "[u-SA-ba ZA-biks PA-ra mô-ni-tô-ri-THAR las RÊ-dês]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_56",
+    "word": "Para proteger los sistemas, utilizaba herramientas como un EDR, un SIEM y un escáner de vulnerabilidades.",
+    "translation": "Para proteger os sistemas, eu utilizava ferramentas como um EDR, um SIEM e um scanner de vulnerabilidades.",
+    "syllables": [
+      "Para",
+      "proteger",
+      "los",
+      "sistemas",
+      "utilizaba",
+      "herramientas",
+      "como",
+      "un",
+      "EDR",
+      "un",
+      "SIEM",
+      "y",
+      "un",
+      "escáner",
+      "de",
+      "vulnerabilidades"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈpa.ɾa pɾo.te.ˈxeɾ los sis.ˈte.mas u.ti.li.ˈθa.βa e.ra.ˈmjen.tas ˈko.mo un e.de.ˈe.re un sjem i un es.ˈka.neɾ de bul.ne.ɾa.βi.li.ˈða.ðes/",
+    "portuguesePhonetic": "[PA-ra prô-tê-RRÊR lôs sis-TÊ-mas, u-ti-li-THA-ba ê-rra-MIÊN-tas KÔ-mô un ê-dê-Ê-rrê, un siêm i un ês-KA-nêr dê bul-nê-ra-bi-li-DA-dês]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_57",
+    "word": "¿Puedes contarme un problema técnico que resolviste y cómo lo solucionaste?",
+    "translation": "Pode me contar um problema técnico que você resolveu e como solucionou?",
+    "syllables": [
+      "Puedes",
+      "contarme",
+      "un",
+      "problema",
+      "técnico",
+      "que",
+      "resolviste",
+      "y",
+      "cómo",
+      "lo",
+      "solucionaste"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈpwe.ðes kon.ˈtaɾ.me um pɾo.ˈβle.ma ˈtek.ni.ko ke re.sol.ˈβis.te i ˈko.mo lo so.lu.θjo.ˈnas.te/",
+    "portuguesePhonetic": "[PUÊ-dês kôn-TAR-mê um prô-BLÊ-ma TÉK-ni-kô kê rê-sôl-BIS-tê i KÔ-mô lô sô-lu-thiô-NAS-tê]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_58",
+    "word": "Identifiqué una conexión a internet inestable en una de las sedes.",
+    "translation": "Identifiquei uma conexão de internet instável em uma das unidades.",
+    "syllables": [
+      "Identifiqué",
+      "una",
+      "conexión",
+      "a",
+      "internet",
+      "inestable",
+      "en",
+      "una",
+      "de",
+      "las",
+      "sedes"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/i.ðen.ti.fi.ˈke ˈu.na ko.nek.ˈsjon a in.teɾ.ˈnet i.nes.ˈta.βle en ˈu.na de las ˈse.ðes/",
+    "portuguesePhonetic": "[i-dên-ti-fi-KÊ U-na kô-nêk-SIÔN a in-têr-NÉT i-nês-TA-blê ên U-na dê las SÊ-dês]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_59",
+    "word": "Esa inestabilidad hacía que dejara de funcionar el acceso a internet de la sede.",
+    "translation": "Essa instabilidade fazia com que o acesso à internet da unidade parasse de funcionar.",
+    "syllables": [
+      "Esa",
+      "inestabilidad",
+      "hacía",
+      "que",
+      "dejara",
+      "de",
+      "funcionar",
+      "el",
+      "acceso",
+      "a",
+      "internet",
+      "de",
+      "la",
+      "sede"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈe.sa i.nes.ta.βi.li.ˈðað a.ˈθi.a ke de.ˈxa.ɾa de fun.θjo.ˈnaɾ el ak.ˈθe.so a in.teɾ.ˈnet de la ˈse.ðe/",
+    "portuguesePhonetic": "[Ê-sa i-nês-ta-bi-li-DAD a-THÍ-a kê dê-RRA-ra dê fun-thiô-NAR êl ak-THÊ-sô a in-têr-NÉT dê la SÊ-dê]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_60",
+    "word": "Para cambiar a la otra conexión, indiqué al técnico de campo que desconectara el cable de internet del puerto del router.",
+    "translation": "Para mudar para a outra conexão, orientei o técnico de campo a desconectar o cabo de internet da porta do roteador.",
+    "syllables": [
+      "Para",
+      "cambiar",
+      "a",
+      "la",
+      "otra",
+      "conexión",
+      "indiqué",
+      "al",
+      "técnico",
+      "de",
+      "campo",
+      "que",
+      "desconectara",
+      "el",
+      "cable",
+      "de",
+      "internet",
+      "del",
+      "puerto",
+      "del",
+      "router"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈpa.ɾa kam.ˈbjaɾ a la ˈo.tɾa ko.nek.ˈsjon in.di.ˈke al ˈtek.ni.ko de ˈkam.po ke des.ko.nek.ˈta.ɾa el ˈka.βle de in.teɾ.ˈnet del ˈpweɾ.to del ˈru.teɾ/",
+    "portuguesePhonetic": "[PA-ra kam-BIAR a la Ô-tra kô-nêk-SIÔN, in-di-KÊ al TÉK-ni-kô dê KAM-pô kê dês-kô-nêk-TA-ra êl KA-blê dê in-têr-NÉT dêl PUÊR-tô dêl RU-têr]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_61",
+    "word": "¿Volvió a funcionar internet después de desconectar el cable?",
+    "translation": "A internet voltou a funcionar depois de desconectar o cabo?",
+    "syllables": [
+      "Volvió",
+      "a",
+      "funcionar",
+      "internet",
+      "después",
+      "de",
+      "desconectar",
+      "el",
+      "cable"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/bol.ˈβjo a fun.θjo.ˈnaɾ in.teɾ.ˈnet des.ˈpwes de des.ko.nek.ˈtaɾ el ˈka.βle/",
+    "portuguesePhonetic": "[bôl-BIÔ a fun-thiô-NAR in-têr-NÉT dês-PUÊS dê dês-kô-nêk-TAR êl KA-blê]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_62",
+    "word": "Sí, internet volvió a funcionar después de desconectar el cable.",
+    "translation": "Sim, a internet voltou a funcionar depois de desconectar o cabo.",
+    "syllables": [
+      "Sí",
+      "internet",
+      "volvió",
+      "a",
+      "funcionar",
+      "después",
+      "de",
+      "desconectar",
+      "el",
+      "cable"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/si in.teɾ.ˈnet bol.ˈβjo a fun.θjo.ˈnaɾ des.ˈpwes de des.ko.nek.ˈtaɾ el ˈka.βle/",
+    "portuguesePhonetic": "[sí, in-têr-NÉT bôl-BIÔ a fun-thiô-NAR dês-PUÊS dê dês-kô-nêk-TAR êl KA-blê]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_63",
+    "word": "A mi esposa y a mí nos gusta caminar cerca de casa.",
+    "translation": "Minha esposa e eu gostamos de caminhar perto de casa.",
+    "syllables": [
+      "A",
+      "mi",
+      "esposa",
+      "y",
+      "a",
+      "mí",
+      "nos",
+      "gusta",
+      "caminar",
+      "cerca",
+      "de",
+      "casa"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/a mi es.ˈpo.sa i a mi nos ˈɣus.ta ka.mi.ˈnaɾ ˈθeɾ.ka de ˈka.sa/",
+    "portuguesePhonetic": "[a mi ês-PÔ-sa i a mí nôs GUS-ta ka-mi-NAR THÊR-ka dê KA-sa]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_64",
+    "word": "Mañana vamos a levantarnos temprano para ir al gimnasio.",
+    "translation": "Amanhã vamos nos levantar cedo para ir à academia.",
+    "syllables": [
+      "Mañana",
+      "vamos",
+      "a",
+      "levantarnos",
+      "temprano",
+      "para",
+      "ir",
+      "al",
+      "gimnasio"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ma.ˈɲa.na ˈba.mos a le.βan.ˈtaɾ.nos tem.ˈpɾa.no ˈpa.ɾa iɾ al xim.ˈna.sjo/",
+    "portuguesePhonetic": "[ma-NHA-na BA-môs a lê-ban-TAR-nôs têm-PRA-nô PA-ra ir al rrim-NA-siô]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_65",
+    "word": "Ayer hablé con el técnico y él resolvió el problema.",
+    "translation": "Ontem falei com o técnico e ele resolveu o problema.",
+    "syllables": [
+      "Ayer",
+      "hablé",
+      "con",
+      "el",
+      "técnico",
+      "y",
+      "él",
+      "resolvió",
+      "el",
+      "problema"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/a.ˈʝeɾ a.ˈβle kon el ˈtek.ni.ko i el re.sol.ˈβjo el pɾo.ˈβle.ma/",
+    "portuguesePhonetic": "[a-IÊR a-BLÊ kôn êl TÉK-ni-kô i êl rê-sôl-BIÔ êl prô-BLÊ-ma]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_66",
+    "word": "Antes, yo trabajaba en Brasil; ahora busco trabajo en España.",
+    "translation": "Antes, eu trabalhava no Brasil; agora procuro trabalho na Espanha.",
+    "syllables": [
+      "Antes",
+      "yo",
+      "trabajaba",
+      "en",
+      "Brasil",
+      "ahora",
+      "busco",
+      "trabajo",
+      "en",
+      "España"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈan.tes ʝo tɾa.βa.ˈxa.βa em bɾa.ˈsil a.ˈo.ɾa ˈbus.ko tɾa.ˈβa.xo en es.ˈpa.ɲa/",
+    "portuguesePhonetic": "[AN-tês, iô tra-ba-RRA-ba ên bra-SÍL; a-Ô-ra BUS-kô tra-BA-rrô ên ês-PA-nha]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_67",
+    "word": "¿Tú podrías avisarme cuando lleguemos a la estación?",
+    "translation": "Você poderia me avisar quando chegarmos à estação?",
+    "syllables": [
+      "Tú",
+      "podrías",
+      "avisarme",
+      "cuando",
+      "lleguemos",
+      "a",
+      "la",
+      "estación"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/tu po.ˈðɾi.as a.βi.ˈsaɾ.me ˈkwan.do ʎe.ˈɣe.mos a la es.ta.ˈθjon/",
+    "portuguesePhonetic": "[tú pô-DRÍ-as a-bi-SAR-mê KUAN-dô lhê-GUÊ-môs a la ês-ta-THIÔN]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_68",
+    "word": "Hoy ya he hecho los ejercicios, pero aún no he desayunado.",
+    "translation": "Hoje já fiz os exercícios, mas ainda não tomei café da manhã.",
+    "syllables": [
+      "Hoy",
+      "ya",
+      "he",
+      "hecho",
+      "los",
+      "ejercicios",
+      "pero",
+      "aún",
+      "no",
+      "he",
+      "desayunado"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/oj ʝa e ˈe.tʃo los e.xeɾ.ˈθi.θjos ˈpe.ɾo a.ˈun no e de.sa.ʝu.ˈna.ðo/",
+    "portuguesePhonetic": "[ói iá ê Ê-tchô lôs ê-rrêr-THÍ-thiôs, PÊ-rô a-UN nô ê dê-sa-iu-NA-dô]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_69",
+    "word": "Si tú tienes tiempo mañana, podemos encontrarnos a las cinco.",
+    "translation": "Se você tiver tempo amanhã, podemos nos encontrar às cinco.",
+    "syllables": [
+      "Si",
+      "tú",
+      "tienes",
+      "tiempo",
+      "mañana",
+      "podemos",
+      "encontrarnos",
+      "a",
+      "las",
+      "cinco"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/si tu ˈtje.nes ˈtjem.po ma.ˈɲa.na po.ˈðe.mos eŋ.kon.ˈtɾaɾ.nos a las ˈθiŋ.ko/",
+    "portuguesePhonetic": "[si tú TIÊ-nês TIÊM-pô ma-NHA-na, pô-DÊ-môs ên-kôn-TRAR-nôs a las THÍN-kô]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_70",
+    "word": "¿Cuánto cuestan dos cafés y una tostada con tomate?",
+    "translation": "Quanto custam dois cafés e uma torrada com tomate?",
+    "syllables": [
+      "Cuánto",
+      "cuestan",
+      "dos",
+      "cafés",
+      "y",
+      "una",
+      "tostada",
+      "con",
+      "tomate"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈkwan.to ˈkwes.tan dos ka.ˈfes i ˈu.na tos.ˈta.ða kon to.ˈma.te/",
+    "portuguesePhonetic": "[KUAN-tô KUÊS-tan dôs ka-FÊS i U-na tôs-TA-da kôn tô-MA-tê]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_71",
+    "word": "Nos gustaría saber si el agua está incluida en el alquiler.",
+    "translation": "Gostaríamos de saber se a água está incluída no aluguel.",
+    "syllables": [
+      "Nos",
+      "gustaría",
+      "saber",
+      "si",
+      "el",
+      "agua",
+      "está",
+      "incluida",
+      "en",
+      "el",
+      "alquiler"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/nos ɣus.ta.ˈɾi.a sa.ˈβeɾ si el ˈa.ɣwa es.ˈta iŋ.klu.ˈi.ða en el al.ki.ˈleɾ/",
+    "portuguesePhonetic": "[nôs gus-ta-RÍ-a sa-BÊR si êl A-gua ês-TA in-klu-Í-da ên êl al-ki-LÊR]"
+  },
+  {
+    "id": "evaluacion_ciclo_2_parte_2_es_id_72",
+    "word": "Tengo más de dieciocho años de experiencia en redes y ciberseguridad.",
+    "translation": "Tenho mais de dezoito anos de experiência em redes e cibersegurança.",
+    "syllables": [
+      "Tengo",
+      "más",
+      "de",
+      "dieciocho",
+      "años",
+      "de",
+      "experiencia",
+      "en",
+      "redes",
+      "y",
+      "ciberseguridad"
+    ],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/ˈteŋ.ɡo mas de dje.θi.ˈo.tʃo ˈa.ɲos de eks.pe.ˈɾjen.θja en ˈre.ðes i θi.βeɾ.se.ɣu.ɾi.ˈðað/",
+    "portuguesePhonetic": "[TÊN-gô más dê diê-thi-Ô-tchô A-nhôs dê êks-pê-RIÊN-thia ên RÊ-dês i thi-bêr-sê-gu-ri-DAD]"
+  }
+]

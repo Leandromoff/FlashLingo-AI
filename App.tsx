@@ -273,7 +273,7 @@ const App: React.FC = () => {
         if (!hasExplicitToggle) {
           // If no state exists, the first one is implicitly open
           const isFirstItem =
-            groupKey === "super_Grammar" || groupKey === "super_Gramática";
+            groupKey === "super_Evaluation" || groupKey === "super_Evaluación";
           wasOpen = isFirstItem;
         } else {
           wasOpen = prev[groupKey] === true;
@@ -410,20 +410,20 @@ const App: React.FC = () => {
         <>
           {(targetLanguage === "es"
             ? [
+                { title: "Evaluación", groups: ["Evaluación"] },
                 { title: "Gramática", groups: ["Gramática A1", "Gramática A2", "Gramática B1", "Gramática B1+", "Gramática B2", "Gramática C1"] },
                 { title: "Vocabulario", groups: ["Vocabulario A1", "Vocabulario A2", "Vocabulario B1", "Vocabulario B1+", "Vocabulario B2", "Vocabulario C1"] },
                 { title: "Deberes", groups: ["Deberes"] },
                 { title: "Mis estudios", groups: ["Mis estudios", "Palabras esenciales 1", "Palabras esenciales 2", "Frases"] },
                 { title: "Diálogos", groups: ["Diálogos"] },
-                { title: "Evaluación", groups: ["Evaluación"] },
               ]
             : [
+                { title: "Evaluation", groups: ["Evaluation"] },
                 { title: "Grammar", groups: ["Grammar A1", "Grammar A2", "Grammar B1", "Grammar B1+", "Grammar B2", "Grammar C1"] },
                 { title: "Vocabulary", groups: ["Vocabulary A1", "Vocabulary A2", "Vocabulary B1", "Vocabulary B1+", "Vocabulary B2", "Vocabulary C1"] },
                 { title: "W", groups: ["W2", "W4"] },
                 { title: "Dictionary", groups: ["Dictionary"] },
                 { title: "Dialogues", groups: ["Dialogues"] },
-                { title: "Evaluation", groups: ["Evaluation"] },
               ]
           ).map((superCategory, index) => {
             const superKey = `super_${superCategory.title}`;
