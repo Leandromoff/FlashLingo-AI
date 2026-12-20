@@ -1117,5 +1117,95 @@
     "cardCount": 72,
     "en": 0,
     "es": 72
+  },
+  "memorizacion_a1_parte_1_es": {
+    "cardCount": 50,
+    "en": 0,
+    "es": 50
+  },
+  "memorizacion_a1_parte_2_es": {
+    "cardCount": 37,
+    "en": 0,
+    "es": 37
+  },
+  "memorizacion_a1_parte_3_es": {
+    "cardCount": 38,
+    "en": 0,
+    "es": 38
+  },
+  "memorizacion_a2_parte_1_es": {
+    "cardCount": 65,
+    "en": 0,
+    "es": 65
+  },
+  "memorizacion_a2_parte_2_es": {
+    "cardCount": 55,
+    "en": 0,
+    "es": 55
+  },
+  "memorizacion_a2_parte_3_es": {
+    "cardCount": 55,
+    "en": 0,
+    "es": 55
+  },
+  "memorizacion_b1_parte_1_es": {
+    "cardCount": 69,
+    "en": 0,
+    "es": 69
+  },
+  "memorizacion_b1_parte_2_es": {
+    "cardCount": 51,
+    "en": 0,
+    "es": 51
+  },
+  "memorizacion_b1_parte_3_es": {
+    "cardCount": 55,
+    "en": 0,
+    "es": 55
+  },
+  "memorizacion_b2_parte_1_es": {
+    "cardCount": 25,
+    "en": 0,
+    "es": 25
+  },
+  "memorizacion_b2_parte_2_es": {
+    "cardCount": 50,
+    "en": 0,
+    "es": 50
+  },
+  "memorizacion_b2_parte_3_es": {
+    "cardCount": 50,
+    "en": 0,
+    "es": 50
+  },
+  "memorizacion_trabajo_parte_1_es": {
+    "cardCount": 40,
+    "en": 0,
+    "es": 40
+  },
+  "memorizacion_trabajo_parte_2_es": {
+    "cardCount": 51,
+    "en": 0,
+    "es": 51
+  },
+  "memorizacion_trabajo_parte_3_es": {
+    "cardCount": 45,
+    "en": 0,
+    "es": 45
+  },
+  "memorizacion_trabajo_parte_4_es": {
+    "cardCount": 35,
+    "en": 0,
+    "es": 35
+  },
+  "memorizacion_trabajo_parte_5_es": {
+    "cardCount": 20,
+    "en": 0,
+    "es": 20
+  },
+  "memorizacion_trabajo_parte_6_es": {
+    "cardCount": 53,
+    "en": 0,
+    "es": 53
   }
 }

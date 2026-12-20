@@ -764,6 +764,18 @@ const Card: React.FC<CardProps> = ({
             </div>
             
             <div className="w-full border-t border-slate-200 dark:border-slate-700/50"></div>
+
+            {/* Memorization Scene Block */}
+            {data.memoryScene && (
+              <div className="w-full bg-amber-50/90 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 p-4 rounded-2xl shrink-0">
+                <p className="text-amber-600 dark:text-amber-400 text-xs uppercase font-bold tracking-wider mb-1.5 flex items-center justify-center gap-1.5">
+                  <Sparkles size={13} /> Cena para memorizar
+                </p>
+                <p className="text-slate-700 dark:text-slate-200 text-sm sm:text-base font-medium leading-relaxed">
+                  {data.memoryScene}
+                </p>
+              </div>
+            )}
             
             {data.exampleSentence && data.exampleTranslation && (
               <div className="w-full bg-white dark:bg-slate-800/80 border border-slate-100 dark:border-slate-700 p-4 rounded-2xl shrink-0">

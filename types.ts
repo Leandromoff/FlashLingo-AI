@@ -10,6 +10,7 @@ export interface FlashcardData {
   exampleSentence: string;
   exampleTranslation: string;
   grammarExplanation?: string;
+  memoryScene?: string;
   speaker?: string;
 }
 
@@ -1497,5 +1498,131 @@ export const PREDEFINED_TOPICS = [
     isStatic: true,
     group: "Evaluación",
     description: "Días 22–28: reparaciones, transporte, encuentros, perfil profesional y TI",
+  },
+  {
+    id: "memorizacion_a1_parte_1_es",
+    label: "Parte 1",
+    isStatic: true,
+    group: "A1",
+    description: "Cotidiano, escritório e verbos essenciais",
+  },
+  {
+    id: "memorizacion_a1_parte_2_es",
+    label: "Parte 2",
+    isStatic: true,
+    group: "A1",
+    description: "Casa, alimentos e restaurante",
+  },
+  {
+    id: "memorizacion_a1_parte_3_es",
+    label: "Parte 3",
+    isStatic: true,
+    group: "A1",
+    description: "Compras, transporte, cidade, pessoas e tempo",
+  },
+  {
+    id: "memorizacion_a2_parte_1_es",
+    label: "Parte 1",
+    isStatic: true,
+    group: "A2",
+    description: "Trabalho, saúde, banco e burocracia",
+  },
+  {
+    id: "memorizacion_a2_parte_2_es",
+    label: "Parte 2",
+    isStatic: true,
+    group: "A2",
+    description: "Sentimentos, falsos amigos e roupas",
+  },
+  {
+    id: "memorizacion_a2_parte_3_es",
+    label: "Parte 3",
+    isStatic: true,
+    group: "A2",
+    description: "Moradia, lazer em Valência e verbos frequentes",
+  },
+  {
+    id: "memorizacion_b1_parte_1_es",
+    label: "Parte 1",
+    isStatic: true,
+    group: "B1",
+    description: "TI, carreira, opiniões e conectores",
+  },
+  {
+    id: "memorizacion_b1_parte_2_es",
+    label: "Parte 2",
+    isStatic: true,
+    group: "B1",
+    description: "Imprevistos, escritório e tecnologia",
+  },
+  {
+    id: "memorizacion_b1_parte_3_es",
+    label: "Parte 3",
+    isStatic: true,
+    group: "B1",
+    description: "Verbos essenciais, adjetivos e gírias",
+  },
+  {
+    id: "memorizacion_b2_parte_1_es",
+    label: "Parte 1",
+    isStatic: true,
+    group: "B2",
+    description: "TI avançado, segurança e conectores formais",
+  },
+  {
+    id: "memorizacion_b2_parte_2_es",
+    label: "Parte 2",
+    isStatic: true,
+    group: "B2",
+    description: "Expressões idiomáticas e gírias da Espanha",
+  },
+  {
+    id: "memorizacion_b2_parte_3_es",
+    label: "Parte 3",
+    isStatic: true,
+    group: "B2",
+    description: "Verbos formais, cibersegurança e discurso executivo",
+  },
+  {
+    id: "memorizacion_trabajo_parte_1_es",
+    label: "Parte 1",
+    isStatic: true,
+    group: "Trabajo",
+    description: "Entrevista, currículo e processo seletivo",
+  },
+  {
+    id: "memorizacion_trabajo_parte_2_es",
+    label: "Parte 2",
+    isStatic: true,
+    group: "Trabajo",
+    description: "Redes, firewall, VPN e infraestrutura",
+  },
+  {
+    id: "memorizacion_trabajo_parte_3_es",
+    label: "Parte 3",
+    isStatic: true,
+    group: "Trabajo",
+    description: "SOC, cibersegurança, incidentes e normas",
+  },
+  {
+    id: "memorizacion_trabajo_parte_4_es",
+    label: "Parte 4",
+    isStatic: true,
+    group: "Trabajo",
+    description: "Pré-vendas, arquitetura e licenciamento",
+  },
+  {
+    id: "memorizacion_trabajo_parte_5_es",
+    label: "Parte 5",
+    isStatic: true,
+    group: "Trabajo",
+    description: "Ecossistema e produtos Fortinet",
+  },
+  {
+    id: "memorizacion_trabajo_parte_6_es",
+    label: "Parte 6",
+    isStatic: true,
+    group: "Trabajo",
+    description: "Licitações, contratos, vendas e projetos",
   },
 ];

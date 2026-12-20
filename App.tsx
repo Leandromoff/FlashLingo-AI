@@ -273,7 +273,7 @@ const App: React.FC = () => {
         if (!hasExplicitToggle) {
           // If no state exists, the first one is implicitly open
           const isFirstItem =
-            groupKey === "super_Evaluation" || groupKey === "super_Evaluación";
+            groupKey === "super_Evaluation" || groupKey === "super_Memorización";
           wasOpen = isFirstItem;
         } else {
           wasOpen = prev[groupKey] === true;
@@ -410,6 +410,7 @@ const App: React.FC = () => {
         <>
           {(targetLanguage === "es"
             ? [
+                { title: "Memorización", groups: ["A1", "A2", "B1", "B2", "Trabajo"] },
                 { title: "Evaluación", groups: ["Evaluación"] },
                 { title: "Gramática", groups: ["Gramática A1", "Gramática A2", "Gramática B1", "Gramática B1+", "Gramática B2", "Gramática C1"] },
                 { title: "Vocabulario", groups: ["Vocabulario A1", "Vocabulario A2", "Vocabulario B1", "Vocabulario B1+", "Vocabulario B2", "Vocabulario C1"] },
@@ -454,7 +455,11 @@ const App: React.FC = () => {
               });
             });
 
-            if (superTotalDecks === 0 && superCategory.title !== "Mis estudios") return null;
+            if (
+              superTotalDecks === 0 &&
+              superCategory.title !== "Mis estudios" &&
+              superCategory.title !== "Memorización"
+            ) return null;
 
             return (
               <div key={superCategory.title} className="mb-10 w-full relative">

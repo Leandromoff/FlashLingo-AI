@@ -1,0 +1,222 @@
+[
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_1",
+    "word": "FortiGate",
+    "translation": "firewall de nova geração (NGFW) da Fortinet",
+    "syllables": ["FortiGate"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈɡejt/",
+    "portuguesePhonetic": "[fôr-ti-GUÊIT]",
+    "memoryScene": "Um PORTÃO (gate) de FORTALEZA no perímetro da rede."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_2",
+    "word": "FortiManager",
+    "translation": "gestão centralizada de FortiGates",
+    "syllables": ["FortiManager"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈma.na.xeɾ/",
+    "portuguesePhonetic": "[fôr-ti-MÁ-na-rrer]",
+    "memoryScene": "Um MANAGER (gerente) mandando em cem FortiGates de uma vez."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_3",
+    "word": "FortiAnalyzer",
+    "translation": "logs, análise e relatórios centralizados",
+    "syllables": ["FortiAnalyzer"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈa.na.laj.seɾ/",
+    "portuguesePhonetic": "[fôr-ti-Á-na-lai-sser]",
+    "memoryScene": "Um ANALISTA lendo todos os logs e gerando relatórios."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_4",
+    "word": "FortiClient",
+    "translation": "agente de endpoint (VPN, ZTNA, EPP)",
+    "syllables": ["FortiClient"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈklaj.ent/",
+    "portuguesePhonetic": "[fôr-ti-KLÁI-ent]",
+    "memoryScene": "Um agente instalado no notebook do CLIENTE."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_5",
+    "word": "FortiEDR",
+    "translation": "EDR da Fortinet",
+    "syllables": ["FortiEDR"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti ˈe ðe ˈe.re/",
+    "portuguesePhonetic": "[fôr-ti-e-de-ÊRRE]",
+    "memoryScene": "Um guarda-costas dentro de cada endpoint."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_6",
+    "word": "FortiSIEM",
+    "translation": "SIEM da Fortinet",
+    "syllables": ["FortiSIEM"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈsjem/",
+    "portuguesePhonetic": "[fôr-ti-SSIÊM]",
+    "memoryScene": "A central que recebe e correlaciona eventos de toda a rede."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_7",
+    "word": "FortiSOAR",
+    "translation": "SOAR da Fortinet",
+    "syllables": ["FortiSOAR"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈsoɾ/",
+    "portuguesePhonetic": "[fôr-ti-SSÔR]",
+    "memoryScene": "Um maestro que automatiza a resposta a incidentes."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_8",
+    "word": "FortiSwitch",
+    "translation": "switch da Fortinet",
+    "syllables": ["FortiSwitch"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈswitʃ/",
+    "portuguesePhonetic": "[fôr-ti-SUÍTCH]",
+    "memoryScene": "Um switch gerenciado direto pelo FortiGate."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_9",
+    "word": "FortiAP",
+    "translation": "access point da Fortinet",
+    "syllables": ["FortiAP"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti a ˈpe/",
+    "portuguesePhonetic": "[fôr-ti-a-PÊ]",
+    "memoryScene": "Um access point no teto controlado pelo FortiGate."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_10",
+    "word": "FortiSASE",
+    "translation": "SASE da Fortinet",
+    "syllables": ["FortiSASE"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈsa.se/",
+    "portuguesePhonetic": "[fôr-ti-SSÁ-sse]",
+    "memoryScene": "Segurança na nuvem que acompanha o usuário onde ele estiver."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_11",
+    "word": "FortiGuard",
+    "translation": "serviços de inteligência e assinaturas",
+    "syllables": ["FortiGuard"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈɡwaɾð/",
+    "portuguesePhonetic": "[fôr-ti-GUÁRD]",
+    "memoryScene": "Um GUARDA dos laboratórios Fortinet enviando assinaturas atualizadas."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_12",
+    "word": "Security Fabric",
+    "translation": "plataforma integrada da Fortinet",
+    "syllables": ["Security", "Fabric"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/se.ˈkju.ɾi.ti ˈfa.βɾik/",
+    "portuguesePhonetic": "[se-KIU-ri-ti FÁ-brik]",
+    "memoryScene": "Um TECIDO (fabric) que costura todos os produtos Fortinet juntos."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_13",
+    "word": "FortiAuthenticator",
+    "translation": "autenticação e identidade (MFA, SSO)",
+    "syllables": ["FortiAuthenticator"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti au.ten.ti.ˈkej.teɾ/",
+    "portuguesePhonetic": "[fôr-ti-au-ten-ti-KÊI-ter]",
+    "memoryScene": "Um porteiro que confere identidade, RADIUS e SSO."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_14",
+    "word": "FortiToken",
+    "translation": "token de MFA",
+    "syllables": ["FortiToken"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈto.ken/",
+    "portuguesePhonetic": "[fôr-ti-TÔ-ken]",
+    "memoryScene": "Uma ficha (TOKEN) que gera o segundo fator."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_15",
+    "word": "FortiSandbox",
+    "translation": "sandbox",
+    "syllables": ["FortiSandbox"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈsand.boks/",
+    "portuguesePhonetic": "[fôr-ti-SÁND-boks]",
+    "memoryScene": "Uma CAIXA DE AREIA onde o arquivo suspeito brinca sozinho."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_16",
+    "word": "FortiWeb",
+    "translation": "WAF (firewall de aplicações web)",
+    "syllables": ["FortiWeb"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈweβ/",
+    "portuguesePhonetic": "[fôr-ti-UÉB]",
+    "memoryScene": "Um escudo na frente das aplicações WEB."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_17",
+    "word": "FortiNAC",
+    "translation": "controle de acesso à rede (NAC)",
+    "syllables": ["FortiNAC"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈnak/",
+    "portuguesePhonetic": "[fôr-ti-NÁK]",
+    "memoryScene": "Um porteiro que só deixa dispositivos conhecidos ligarem na rede."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_18",
+    "word": "FortiMail",
+    "translation": "segurança de e-mail",
+    "syllables": ["FortiMail"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈmejl/",
+    "portuguesePhonetic": "[fôr-ti-MÊIL]",
+    "memoryScene": "Um carteiro que revista cada e-mail."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_19",
+    "word": "FortiCare",
+    "translation": "contrato de suporte da Fortinet",
+    "syllables": ["FortiCare"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.ˈkeɾ/",
+    "portuguesePhonetic": "[fôr-ti-KÉR]",
+    "memoryScene": "Um contrato de CUIDADO (care): suporte e troca de hardware."
+  },
+  {
+    "id": "memorizacion_trabajo_parte_5_es_id_20",
+    "word": "FortiConverter",
+    "translation": "ferramenta de migração de firewalls",
+    "syllables": ["FortiConverter"],
+    "exampleSentence": "",
+    "exampleTranslation": "",
+    "pronunciation": "/foɾ.ti.kom.ˈbeɾ.teɾ/",
+    "portuguesePhonetic": "[fôr-ti-kon-BÊR-ter]",
+    "memoryScene": "Uma máquina que CONVERTE regras de outro firewall para FortiGate."
+  }
+]
